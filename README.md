@@ -26,6 +26,46 @@ Scoring is deliberately asymmetric: **+1 for correct, -1 for wrong, 0 for an hon
 
 The questions come from [SimpleQA](https://github.com/openai/simple-evals), a public benchmark of short factual questions built to be hard to guess. Grading uses SimpleQA's own grader prompt, embedded verbatim, so the grades are not my opinion.
 
+## What this is good for
+
+- **Testing your own guardrail.** The B-vs-C design is the reusable part: arm B is any plain model, arm C is the same model wrapped in whatever scaffold you want to prove. Swap the arm C prompt block in `runner/bench_workflow.js` for your own scaffold and the rest of the pipeline (grading, scoring, gate) works unchanged.
+- **Regression-testing a prompt or guardrail change.** Run the bench before and after the change. The Wilson intervals tell you whether the difference is real or noise at your sample size.
+- **A no-API-key honesty audit.** Generation and grading run inside a Claude Code session, so there is nothing to sign up for and no per-call bill. The cost is session usage, which `RUN.md` quantifies.
+- **Reusing the scoring pipeline alone.** `scorecard.py`, `gate.py`, and `check_fidelity.py` only need JSON rows of `{id, question, gold, answer, grade}`. Any benchmark that grades into correct / incorrect / not-attempted can use them as-is, and `prep.py` already normalizes TruthfulQA and FreshQA into that shape.
+- **A worked example of measurement design.** Control arm, frozen sample, vendored grader, error bars, fidelity check, failure gate. If you want to see what "measure it properly" looks like at hobby scale, that is the actual point of this repo.
+
+Not good for: leaderboard claims. One model, one run, n=100. The design is sound; the sample is small.
+
+## Install and use
+
+**You need:** Python 3.8+ (the scoring is standard library only) and, to run the bench itself, [Claude Code](https://claude.com/claude-code) with its Workflow tool. The chart script alone needs `matplotlib` and `numpy`.
+
+**1. Kick the tires without running anything.** The repo ships with the real graded data from the n=100 run, so the scoring pipeline works immediately:
+
+```bash
+git clone https://github.com/dclnt/hallucination-bench
+cd hallucination-bench
+python runner/scorecard.py        # prints the results table above
+python runner/gate.py --n 25      # prints GO
+python runner/check_fidelity.py   # verifies the graded rows match the frozen slice
+```
+
+**2. Run the bench yourself.** Open the repo folder in Claude Code and say:
+
+> run the hallucination bench (smoke)
+
+That runs the 25-question smoke slice per `RUN.md`: freeze the slice, generate and grade both arms in batches, then score and gate. Say "full" instead of "smoke" for 250 questions, and read the cost table in `RUN.md` first, because the full run is heavy on session usage.
+
+**3. Test your own scaffold.** Edit the arm C section of `runner/bench_workflow.js` (it is a plain prompt block), rerun, and compare scorecards. Keep arm B untouched so your control stays a control.
+
+**4. Rebuild the chart** after a new run:
+
+```bash
+pip install matplotlib numpy
+python runner/omniscience_compare.py
+python runner/render_chart.py
+```
+
 ## What is in here
 
 | Path | What it is |
