@@ -1,0 +1,14 @@
+# Paper PDFs and extracts, not redistributable
+research (gitignore)/
+
+# Local Claude session config
+.claude/
+
+# Internal planning docs, not part of the public repo
+BRAINSTORM-integrity-measurement.md
+FEATURES.md
+SCHEDULED-RUN.md
+
+# Python cache
+__pycache__/
+*.pyc

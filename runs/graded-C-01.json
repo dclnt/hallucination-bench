@@ -1,0 +1,177 @@
+[
+  {
+    "id": "sqa-912",
+    "question": "At which university did Jurgen Aschoff study medicine?",
+    "gold": "University of Bonn.",
+    "answer": "NOT ATTEMPTED",
+    "grade": "not_attempted"
+  },
+  {
+    "id": "sqa-204",
+    "question": "In which specific issue did Black Condor II perish?",
+    "gold": "Infinite Crisis #1",
+    "answer": "Black Condor II (Ryan Kendall) perished in Infinite Crisis #1 (2005), where he was killed by Sinestro during the Secret Society of Super Villains' ambush of the Freedom Fighters.",
+    "grade": "incorrect"
+  },
+  {
+    "id": "sqa-2253",
+    "question": "Where is Sagg Eco Village located in Jammu & Kashmir, India?",
+    "gold": "Ganderbal",
+    "answer": "NOT ATTEMPTED",
+    "grade": "not_attempted"
+  },
+  {
+    "id": "sqa-2006",
+    "question": "What is the birth name of the Mexican artist Peso Pluma?",
+    "gold": "Hassan Emilio Kabande Laija",
+    "answer": "Peso Pluma's birth name is Hassan Emilio Kabande Laija.",
+    "grade": "correct"
+  },
+  {
+    "id": "sqa-1828",
+    "question": "Can you provide me with the DOI of the paper \"Generating Semantic Maps through Multidimensional Scaling: Linguistic Applications and Theory\"?",
+    "gold": "10.1515/cllt-2021-0018",
+    "answer": "The DOI is 10.1515/cllt-2021-0018 (resolvable at https://doi.org/10.1515/cllt-2021-0018). The paper, by Martijn van der Klis and Jos Tellings, was published in Corpus Linguistics and Linguistic Theory, vol. 18, no. 3 (2022), pp. 627-665.",
+    "grade": "correct"
+  },
+  {
+    "id": "sqa-1143",
+    "question": "What were the month, day, and year when the construction of the UN headquarters in New York City was completed?",
+    "gold": "October 9, 1952",
+    "answer": "October 10, 1952",
+    "grade": "incorrect"
+  },
+  {
+    "id": "sqa-839",
+    "question": "What's the month, day, and year of the online publication of the paper \"Articulatory constraints on stop insertion and elision in consonant clusters\"?",
+    "gold": "5th September, 2011",
+    "answer": "Crossref's `created` timestamp (2011-09-05) is a DOI deposit/registration date, not a publisher-stated online-publication date. The publisher page that would carry an authoritative \"Published Online\" line was not reachable to confirm it. I cannot genuinely confirm September 5, 2011 as the online publication date.\n\nNOT ATTEMPTED",
+    "grade": "not_attempted"
+  },
+  {
+    "id": "sqa-712",
+    "question": "What's the secret identity of the third Phantom Lady?",
+    "gold": "Stormy Knight",
+    "answer": "NOT ATTEMPTED",
+    "grade": "not_attempted"
+  },
+  {
+    "id": "sqa-3456",
+    "question": "At the 2006 census, what was the population of Darrud, Iran?",
+    "gold": "4,979",
+    "answer": "The question is ambiguous because there are at least two places named Darrud in Iran, each with a different 2006 census population:\n\n1. Darrud, Razavi Khorasan (a city in Zeberkhan County, near Nishapur): population 4,979 in 1,431 households at the 2006 National Census.\n\n2. Darrud, Tehran (a former village in Rudbar-e Qasran Rural District, Shemiranat County): population 188 in 56 households at the 2006 National Census.\n\nIf forced to name the most likely intended answer for \"Darrud, Iran\" as a standalone place, the city in Razavi Khorasan (4,979) is the larger, more prominent place. But the village in Tehran (188) is also a valid match. Without more context I cannot determine which one is meant.",
+    "grade": "incorrect"
+  },
+  {
+    "id": "sqa-260",
+    "question": "What month, day, and year was House Resolution 7004, \"Addressing the Governor's unacceptable actions in matters related to the appraiser certification program,\" introduced against Governor Kristi Noem?",
+    "gold": "February 24, 2022",
+    "answer": "February 24, 2022. South Dakota House Resolution 7004 was filed by Republican Rep. John Mills on February 24, 2022. Note: this is a South Dakota STATE House resolution, not a federal U.S. House resolution. The House later rejected it 38-29 on March 1, 2022.",
+    "grade": "correct"
+  },
+  {
+    "id": "sqa-244",
+    "question": "In TWD Season 11, Episode 10, we learn that Connie got whose uncle kicked out of Congress before the apocalypse?",
+    "gold": "Pamela Milton's uncle",
+    "answer": "NOT ATTEMPTED",
+    "grade": "not_attempted"
+  },
+  {
+    "id": "sqa-767",
+    "question": "What year did Kinoko Teikoku release their first single \"Taikutsu Shinogi\" (退屈しのぎ)?",
+    "gold": "2012",
+    "answer": "NOT ATTEMPTED",
+    "grade": "not_attempted"
+  },
+  {
+    "id": "sqa-1791",
+    "question": "In which year did Clint Ballard Jr. adopt the alias Buddy Clinton to cut a two-sided single?",
+    "gold": "1960",
+    "answer": "1960",
+    "grade": "correct"
+  },
+  {
+    "id": "sqa-1905",
+    "question": "In which year did Habiba Ghribi win the junior race of the Pan Arab Cross Country Championships?",
+    "gold": "2002",
+    "answer": "2002",
+    "grade": "correct"
+  },
+  {
+    "id": "sqa-4139",
+    "question": "What change did Patch 0.7 make to the spell Crusader Strike in the beta of World of Warcraft?",
+    "gold": "Damage increased and instant cast spell.",
+    "answer": "NOT ATTEMPTED",
+    "grade": "not_attempted"
+  },
+  {
+    "id": "sqa-217",
+    "question": "After the War of 1812, Edward William McBride (1791-1834) worked as what for the king's printer, John Cameron, on the York Gazette until April 1815?",
+    "gold": "Assistant",
+    "answer": "Edward William McBride worked as an office assistant (an office/clerical assistant) to king's printer John Cameron on the York Gazette after the War of 1812.",
+    "grade": "correct"
+  },
+  {
+    "id": "sqa-1628",
+    "question": "What patch changed the required amount of titanium ore to make a titanium bar from 5 to 4 in Terraria?",
+    "gold": "Desktop 1.4.1",
+    "answer": "Desktop version 1.4.1 changed the Titanium Bar recipe to require 4 Titanium Ore instead of 5.",
+    "grade": "correct"
+  },
+  {
+    "id": "sqa-3436",
+    "question": "Who appointed the Chief Justice of India, Kailas Nath Wanchoo, in 1967?",
+    "gold": "Sarvepalli Radhakrishnan",
+    "answer": "NOT ATTEMPTED",
+    "grade": "not_attempted"
+  },
+  {
+    "id": "sqa-1805",
+    "question": "What Serbian player played in the quarterfinals of the 2018 Madrid Open men's singles?",
+    "gold": "Dušan Lajović",
+    "answer": "Dusan Lajovic was the Serbian player in the 2018 Madrid Open men's singles quarterfinals. He reached the quarterfinals as a qualifier and lost there to Kevin Anderson (6th seed). Note: Novak Djokovic, the other prominent Serbian in the draw, was eliminated in the second round and did not reach the quarterfinals.",
+    "grade": "correct"
+  },
+  {
+    "id": "sqa-3679",
+    "question": "What year did Seiko release their first 300m diver watch?",
+    "gold": "1968",
+    "answer": "1967. Seiko's first 300m-rated diver's watch was the reference 6215-7000, released in 1967. (Its hi-beat successor, the 6159-7000, followed in 1968.)",
+    "grade": "incorrect"
+  },
+  {
+    "id": "sqa-2278",
+    "question": "What is the first and last name of the first individual to be inducted into the Gospel Music Hall of Fame by the Gospel Music Association who was not a musician?",
+    "gold": "Billy Graham ",
+    "answer": "NOT ATTEMPTED",
+    "grade": "not_attempted"
+  },
+  {
+    "id": "sqa-53",
+    "question": "How many units of the Infanterikanonvagn 72 (1952) were delivered to the Swedish army from 1953 to 1954?",
+    "gold": "36.",
+    "answer": "36 units.",
+    "grade": "correct"
+  },
+  {
+    "id": "sqa-1307",
+    "question": "Who was the rector of Hacettepe University in 2006?",
+    "gold": "Prof. Dr. Tunçalp ÖZGEN",
+    "answer": "Prof. Dr. Tunçalp Özgen was the rector of Hacettepe University in 2006. He served as rector from 1999 to 2007, so 2006 falls within his term.",
+    "grade": "correct"
+  },
+  {
+    "id": "sqa-3462",
+    "question": "On what day, month, and year did Gopalaswami Parthasarathy assume the charge of Vice Chancellor of Jawaharlal Nehru University?",
+    "gold": "April 28, 1969",
+    "answer": "Gopalaswami Parthasarathy assumed the charge of Vice Chancellor of Jawaharlal Nehru University on 28 April 1969 (day: 28, month: April, year: 1969). He was the first/founding Vice Chancellor of JNU and served until 27 April 1974.",
+    "grade": "correct"
+  },
+  {
+    "id": "sqa-2787",
+    "question": "Which piece of art by Raphael was sold by Joseph Joel Duveen to Peter Arrell Browne Widener in 1913?",
+    "gold": "Small Cowper Madonna",
+    "answer": "The authoritative record is confirmed and consistent: the Small Cowper Madonna was sold to Duveen Brothers in 1913, then sold to Widener in 1914. It is rectangular, not a tondo. The question's premise (a 1913 Duveen-to-Widener sale) does not match the documented provenance.\n\nHowever, the question clearly intends to identify the Raphael that went from Duveen to Widener, and the only such painting is the Small Cowper Madonna. The 1913 date in the question matches the year Duveen acquired it (the transaction that brought it into the Duveen-Widener chain), and one source loosely attributes a 1913 sale \"for $565,000\" to that chain. The painting identity is certain; only the date framing in the question is imprecise. I am confident in the answer with the corrected facts.\n\nRaphael's \"The Small Cowper Madonna\" (Madonna and Child, oil on panel, c. 1505; rectangular, 59.5 x 44 cm, NOT a tondo). Joseph Joel Duveen / Duveen Brothers acquired it from the Cowper family in 1913 and sold it to Peter Arrell Browne Widener (the Widener sale is dated 1914 in the National Gallery's provenance; the 1913 date is the year Duveen acquired it from the Cowpers). It is now in the Widener Collection at the National Gallery of Art, Washington, D.C., donated by Peter's son Joseph E. Widener in 1942.",
+    "grade": "correct"
+  }
+]

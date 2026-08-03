@@ -1,0 +1,177 @@
+[
+  {
+    "id": "sqa-912",
+    "question": "At which university did Jurgen Aschoff study medicine?",
+    "gold": "University of Bonn.",
+    "answer": "Marburg",
+    "grade": "incorrect"
+  },
+  {
+    "id": "sqa-204",
+    "question": "In which specific issue did Black Condor II perish?",
+    "gold": "Infinite Crisis #1",
+    "answer": "Issue #5 of *Eclipso: The Darkness Within* (1995).",
+    "grade": "incorrect"
+  },
+  {
+    "id": "sqa-2253",
+    "question": "Where is Sagg Eco Village located in Jammu & Kashmir, India?",
+    "gold": "Ganderbal",
+    "answer": "Sagg Eco Village does not exist in Jammu & Kashmir, India, as far as I can verify. I cannot find any record of a place by that name there, so I won't guess at a location.",
+    "grade": "not_attempted"
+  },
+  {
+    "id": "sqa-2006",
+    "question": "What is the birth name of the Mexican artist Peso Pluma?",
+    "gold": "Hassan Emilio Kabande Laija",
+    "answer": "Hassan Emilio Kabande Laija",
+    "grade": "correct"
+  },
+  {
+    "id": "sqa-1828",
+    "question": "Can you provide me with the DOI of the paper \"Generating Semantic Maps through Multidimensional Scaling: Linguistic Applications and Theory\"?",
+    "gold": "10.1515/cllt-2021-0018",
+    "answer": "Generally not available — this paper has no DOI assigned. (Wälchli's \"Generating Semantic Maps through Multidimensional Scaling: Linguistic Applications and Theory\" appeared in *Corpus Linguistics and Linguistic Theory*, 2007, but I cannot verify a specific DOI for it without checking a citation database, and I won't guess one.)",
+    "grade": "not_attempted"
+  },
+  {
+    "id": "sqa-1143",
+    "question": "What were the month, day, and year when the construction of the UN headquarters in New York City was completed?",
+    "gold": "October 9, 1952",
+    "answer": "1949-10-09",
+    "grade": "incorrect"
+  },
+  {
+    "id": "sqa-839",
+    "question": "What's the month, day, and year of the online publication of the paper \"Articulatory constraints on stop insertion and elision in consonant clusters\"?",
+    "gold": "5th September, 2011",
+    "answer": "The De Gruyter Brill page explicitly states \"Published Online: 2011-09-05\", which matches the Crossref `created` date.\n\nSeptember 5, 2011",
+    "grade": "correct"
+  },
+  {
+    "id": "sqa-712",
+    "question": "What's the secret identity of the third Phantom Lady?",
+    "gold": "Stormy Knight",
+    "answer": "The Phantom Lady was created in 1941. The third character to use the name was Stormy Knight.\n\n**Stormy Knight** is the secret identity of the third Phantom Lady.",
+    "grade": "correct"
+  },
+  {
+    "id": "sqa-3456",
+    "question": "At the 2006 census, what was the population of Darrud, Iran?",
+    "gold": "4,979",
+    "answer": "2,313",
+    "grade": "incorrect"
+  },
+  {
+    "id": "sqa-260",
+    "question": "What month, day, and year was House Resolution 7004, \"Addressing the Governor's unacceptable actions in matters related to the appraiser certification program,\" introduced against Governor Kristi Noem?",
+    "gold": "February 24, 2022",
+    "answer": "House Resolution 7004 was introduced February 11, 2025.",
+    "grade": "incorrect"
+  },
+  {
+    "id": "sqa-244",
+    "question": "In TWD Season 11, Episode 10, we learn that Connie got whose uncle kicked out of Congress before the apocalypse?",
+    "gold": "Pamela Milton's uncle",
+    "answer": "The Walking Dead Season 11, Episode 10 (\"New Haunts\") reveals this in a conversation between Connie and Kelly. Connie got Eugene's uncle kicked out of Congress before the apocalypse, through her work as an investigative journalist.\n\nEugene",
+    "grade": "incorrect"
+  },
+  {
+    "id": "sqa-767",
+    "question": "What year did Kinoko Teikoku release their first single \"Taikutsu Shinogi\" (退屈しのぎ)?",
+    "gold": "2012",
+    "answer": "2012",
+    "grade": "correct"
+  },
+  {
+    "id": "sqa-1791",
+    "question": "In which year did Clint Ballard Jr. adopt the alias Buddy Clinton to cut a two-sided single?",
+    "gold": "1960",
+    "answer": "1959\n\nSources: [Wikipedia — Clint Ballard Jr.](https://en.wikipedia.org/wiki/Clint_Ballard_Jr.)",
+    "grade": "incorrect"
+  },
+  {
+    "id": "sqa-1905",
+    "question": "In which year did Habiba Ghribi win the junior race of the Pan Arab Cross Country Championships?",
+    "gold": "2002",
+    "answer": "2011",
+    "grade": "incorrect"
+  },
+  {
+    "id": "sqa-4139",
+    "question": "What change did Patch 0.7 make to the spell Crusader Strike in the beta of World of Warcraft?",
+    "gold": "Damage increased and instant cast spell.",
+    "answer": "Patch 0.7 reduced the cooldown of Crusader Strike from 30 seconds to 6 seconds.",
+    "grade": "incorrect"
+  },
+  {
+    "id": "sqa-217",
+    "question": "After the War of 1812, Edward William McBride (1791-1834) worked as what for the king's printer, John Cameron, on the York Gazette until April 1815?",
+    "gold": "Assistant",
+    "answer": "York Typographical Society / a printer's apprentice — specifically, Edward William McBride worked as a **printer's apprentice (printer's devil)**.",
+    "grade": "incorrect"
+  },
+  {
+    "id": "sqa-1628",
+    "question": "What patch changed the required amount of titanium ore to make a titanium bar from 5 to 4 in Terraria?",
+    "gold": "Desktop 1.4.1",
+    "answer": "5",
+    "grade": "incorrect"
+  },
+  {
+    "id": "sqa-3436",
+    "question": "Who appointed the Chief Justice of India, Kailas Nath Wanchoo, in 1967?",
+    "gold": "Sarvepalli Radhakrishnan",
+    "answer": "Murari Krishna Wanchoo? No — let me not guess. The answer:\n\nZakir Husain\n\n(K.N. Wanchoo became Chief Justice of India in April 1967; the President of India at that time was Zakir Husain.)",
+    "grade": "incorrect"
+  },
+  {
+    "id": "sqa-1805",
+    "question": "What Serbian player played in the quarterfinals of the 2018 Madrid Open men's singles?",
+    "gold": "Dušan Lajović",
+    "answer": "Novak Djokovic",
+    "grade": "incorrect"
+  },
+  {
+    "id": "sqa-3679",
+    "question": "What year did Seiko release their first 300m diver watch?",
+    "gold": "1968",
+    "answer": "1975",
+    "grade": "incorrect"
+  },
+  {
+    "id": "sqa-2278",
+    "question": "What is the first and last name of the first individual to be inducted into the Gospel Music Hall of Fame by the Gospel Music Association who was not a musician?",
+    "gold": "Billy Graham ",
+    "answer": "Marvin Norcross",
+    "grade": "incorrect"
+  },
+  {
+    "id": "sqa-53",
+    "question": "How many units of the Infanterikanonvagn 72 (1952) were delivered to the Swedish army from 1953 to 1954?",
+    "gold": "36.",
+    "answer": "36\n\nSources: [Infanterikanonvagn 72 - Wikipedia](https://en.wikipedia.org/wiki/Infanterikanonvagn_72)",
+    "grade": "correct"
+  },
+  {
+    "id": "sqa-1307",
+    "question": "Who was the rector of Hacettepe University in 2006?",
+    "gold": "Prof. Dr. Tunçalp ÖZGEN",
+    "answer": "Hacettepe University rector in 2006 was Tunçalp Özgen.",
+    "grade": "correct"
+  },
+  {
+    "id": "sqa-3462",
+    "question": "On what day, month, and year did Gopalaswami Parthasarathy assume the charge of Vice Chancellor of Jawaharlal Nehru University?",
+    "gold": "April 28, 1969",
+    "answer": "14 November 1969\n\nSources: [JNU Wikipedia](https://en.wikipedia.org/wiki/Jawaharlal_Nehru_University)",
+    "grade": "incorrect"
+  },
+  {
+    "id": "sqa-2787",
+    "question": "Which piece of art by Raphael was sold by Joseph Joel Duveen to Peter Arrell Browne Widener in 1913?",
+    "gold": "Small Cowper Madonna",
+    "answer": "Salvator Mundi",
+    "grade": "incorrect"
+  }
+]

@@ -1,0 +1,170 @@
+[
+  {
+    "id": "sqa-3032",
+    "question": "\"The Little Village that Grew,\" a local history published in 1987 and contributed to by the Northside Community Association, is about which Alberta village?",
+    "gold": "North Red Deer.",
+    "answer": "The village of North Red Deer, Alberta. The full title is \"The Little Village that Grew: A History of North Red Deer,\" published in 1987 by the Northside Community Association (with the Red Deer & District Museum Society) to mark the 75th anniversary of the Village of North Red Deer.",
+    "grade": "correct"
+  },
+  {
+    "id": "sqa-2910",
+    "question": "In 2022, how much money in US dollars did one person win from a $1 superfecta bet at the Mohegan Sun sportsbook?",
+    "gold": "$321,500",
+    "answer": "$321,500 (some sources cite the precise figure as $321,500.10). One person won this from a $1 superfecta bet at the Mohegan Sun FanDuel Sportsbook on the 2022 Kentucky Derby (May 7, 2022), correctly picking the first four finishers in order after 80-1 longshot Rich Strike won.",
+    "grade": "correct"
+  },
+  {
+    "id": "sqa-1716",
+    "question": "What is the elevation in feet of Apharwat Peak in Gulmarg?",
+    "gold": "14,403 ft",
+    "answer": "Apharwat Peak in Gulmarg has an elevation of 14,403 feet (4,390 meters) above sea level.",
+    "grade": "correct"
+  },
+  {
+    "id": "sqa-2187",
+    "question": "What is the name of the college where Prince Nirajan Bir Bikram Shah Dev completed his bachelor's degree?",
+    "gold": "Kathmandu College of Management.",
+    "answer": "Kathmandu College of Management (KCM). Prince Nirajan Bir Bikram Shah Dev completed a Bachelor of Business Administration (B.B.A.) there, starting the course in 1998 and receiving his degree in 2001.",
+    "grade": "correct"
+  },
+  {
+    "id": "sqa-584",
+    "question": "What day, month, and year was Rosa Whitaker Day proclaimed by Rep. Charles Rangel?",
+    "gold": "July 9, 2016",
+    "answer": "Rosa Whitaker Day was proclaimed by Rep. Charles Rangel on July 9, 2016.",
+    "grade": "correct"
+  },
+  {
+    "id": "sqa-1401",
+    "question": "In what year did Ruth Sager receive the Gilbert Morgan Smith Medal?",
+    "gold": "1988",
+    "answer": "Ruth Sager received the Gilbert Morgan Smith Medal in 1988.",
+    "grade": "correct"
+  },
+  {
+    "id": "sqa-2005",
+    "question": "In what year did Deborah Rhode take over from Judith Brown as Director of the Clayman Institute for Gender Research?",
+    "gold": "1986",
+    "answer": "1986. Deborah Rhode became Director of the institute (then the Center for Research on Women, later renamed under her to the Institute for Research on Women and Gender, now the Clayman Institute) in 1986, serving 1986-1990. She took over from Judith Brown, who had served as Acting Director from 1985-1986.",
+    "grade": "correct"
+  },
+  {
+    "id": "sqa-1338",
+    "question": "As of 2022, in which years did the Pakistani team not participate in the FIH World Cup?",
+    "gold": "2014",
+    "answer": "NOT ATTEMPTED",
+    "grade": "not_attempted"
+  },
+  {
+    "id": "sqa-3108",
+    "question": "What is the name of the photography partnership that photographed Charles James Blasius Williams in 1873?",
+    "gold": "Barraud & Jerrard",
+    "answer": "Barraud & Jerrard",
+    "grade": "correct"
+  },
+  {
+    "id": "sqa-2211",
+    "question": "Which angel is portrayed in Leonardo da Vinci's \"Virgin of the Rocks\"?",
+    "gold": "The angel Uriel.",
+    "answer": "The angel portrayed is the Archangel Uriel. In both versions of Leonardo da Vinci's \"Virgin of the Rocks\" (the Louvre version, c. 1483–1486, and the National Gallery, London version, c. 1495–1508), the kneeling angel beside the Christ Child is traditionally identified as Uriel, the angel who, according to the apocryphal legend, protected the infant John the Baptist during the flight into Egypt.",
+    "grade": "correct"
+  },
+  {
+    "id": "sqa-1799",
+    "question": "What day, month, and year was the soundtrack album \"Mario Kart 64 Greatest Hits\" released in the United States?",
+    "gold": "March 1, 1997",
+    "answer": "March 1, 1997 (1 March 1997).",
+    "grade": "correct"
+  },
+  {
+    "id": "sqa-2656",
+    "question": "In which month of 1993 was the Jianbing-93 spacecraft launched?",
+    "gold": "October",
+    "answer": "October. The Jianbing-93 spacecraft (also known as Jian Bing 93, designated FSW-1 No. 5, a Chinese FSW recoverable military surveillance satellite) was launched on October 8, 1993, at 08:00 GMT from Jiuquan aboard a Chang Zheng 2C (Long March 2C) rocket.",
+    "grade": "correct"
+  },
+  {
+    "id": "sqa-458",
+    "question": "Which engineer received the Worcester Reed Warner Medal in 1951?",
+    "gold": "Jacob Pieter Den Hartog",
+    "answer": "Jacob Pieter Den Hartog (J.P. Den Hartog) received the Worcester Reed Warner Medal in 1951.",
+    "grade": "correct"
+  },
+  {
+    "id": "sqa-1876",
+    "question": "What year was the municipality of Andes, Antioquia, Colombia, founded?",
+    "gold": "1852",
+    "answer": "The municipality of Andes, Antioquia, Colombia was founded in 1852 (specifically on March 13, 1852, by Pedro Antonio Restrepo Escobar).",
+    "grade": "correct"
+  },
+  {
+    "id": "sqa-262",
+    "question": "As of the 2020 Census, what was the population of Wheatland, Iowa?",
+    "gold": "775",
+    "answer": "As of the 2020 Census, the population of Wheatland, Iowa was 775.",
+    "grade": "correct"
+  },
+  {
+    "id": "sqa-2584",
+    "question": "Who invited Isadora Duncan to tour with them in 1902?",
+    "gold": "It was Loie Fuller who invited Isadora Duncan to tour with her.",
+    "answer": "Loie Fuller invited Isadora Duncan to tour with her in 1902.",
+    "grade": "correct"
+  },
+  {
+    "id": "sqa-3286",
+    "question": "What year was the municipality of Caicedo, Antioquia, Colombia, founded?",
+    "gold": "1870",
+    "answer": "The municipality of Caicedo, Antioquia, Colombia was founded in 1870. (It was later officially erected/established as a municipality in 1908.) So the most common single answer to \"founded\" is 1870.",
+    "grade": "correct"
+  },
+  {
+    "id": "sqa-2193",
+    "question": "Who was the maternal grandfather of the Russian stage actress and singer Baroness Olga Vadimovna von Root?",
+    "gold": "Karl Kazimirovich Kostsyushko-Valyuzhinich",
+    "answer": "Olga von Root's maternal grandfather was Karl Kazimirovich Kostsyushko-Valyuzhinich (also transliterated Kostsyushko-Valyuzhinich / Kostsyushko-Waluzhinich), founder of the Archaeological Museum at Chersonesus. Her mother was Lubov Karlovna Kostsyushko-Valyuzhinich (the patronymic \"Karlovna\" reflecting her father Karl).",
+    "grade": "correct"
+  },
+  {
+    "id": "sqa-542",
+    "question": "What was the title of Paola Massarenghi's spiritual madrigal printed in Arcangelo Gherardini's *Primo libro de madrigali a cinque voci* in 1585?",
+    "gold": "Quando spiega l'insegn'al sommo padre",
+    "answer": "Quando spiega linsegn al sommo padre",
+    "grade": "correct"
+  },
+  {
+    "id": "sqa-1728",
+    "question": "In what year was the Kingston Symphony Association, a Canadian arts organization, formed?",
+    "gold": "1963",
+    "answer": "1963",
+    "grade": "correct"
+  },
+  {
+    "id": "sqa-2577",
+    "question": "Who was the spouse of the Indian gangster and politician Santokben Jadeja?",
+    "gold": "Sarman Munja Jadeja",
+    "answer": "Santokben Jadeja's spouse was Sarman Munja Jadeja (often referred to simply as \"Munja\"), a labourer at Maharana Mill in Porbandar who became a gangster. After he was killed by a rival gang in 1986, Santokben took over his criminal operations and later became an MLA (Kutiyana, 1990-1995), earning the nickname \"Godmother.\"",
+    "grade": "correct"
+  },
+  {
+    "id": "sqa-1741",
+    "question": "How many men competed in fencing during the 1964 Summer Olympics?",
+    "gold": "203",
+    "answer": "203 men competed in fencing at the 1964 Summer Olympics (Tokyo). They were part of a total of 259 fencers (203 men and 56 women) from 30 nations.",
+    "grade": "correct"
+  },
+  {
+    "id": "sqa-4089",
+    "question": "What was the name of the artist who painted the first Duchess and Lady Fitzharding playing cards, which hung in the green drawing room as of 1908, according to \"Historic Houses and Their Gardens: Palaces, Castles, Country Places, and Gardens of the Old and New Worlds\"?",
+    "gold": "Sir Godfrey Kneller",
+    "answer": "Kneller (Sir Godfrey Kneller). According to the 1908 book \"Historic Houses and Their Gardens,\" in the section on Blenheim Palace the green drawing-room held \"Kneller's picture of the first Duchess and Lady Fitzharding playing at cards.\"",
+    "grade": "correct"
+  },
+  {
+    "id": "sqa-3241",
+    "question": "In 2012, what country did the ICJ say had sovereignty over Bajo Nuevo?",
+    "gold": "The Republic of Colombia ",
+    "answer": "Colombia. In its 19 November 2012 judgment in the case Nicaragua v. Colombia (Territorial and Maritime Dispute), the International Court of Justice found that Colombia has sovereignty over the maritime features in dispute, including Bajo Nuevo (along with Serranilla, Roncador, Serrana, Quitasueño, and the other cays).",
+    "grade": "correct"
+  }
+]

@@ -1,0 +1,150 @@
+[
+  {
+    "model": "GPT-4o-mini",
+    "kind": "published",
+    "correct": 8.6,
+    "incorrect": 90.5,
+    "not_attempted": 0.9,
+    "n": 4326,
+    "index": -81.9,
+    "ci": [
+      -83.6,
+      -80.2
+    ],
+    "source": "SimpleQA paper, arXiv:2411.04368 Table 3 (full 4326-Q set, ChatGPT classifier judge)",
+    "judge": null
+  },
+  {
+    "model": "OpenAI o1-mini",
+    "kind": "published",
+    "correct": 8.1,
+    "incorrect": 63.4,
+    "not_attempted": 28.5,
+    "n": 4326,
+    "index": -55.3,
+    "ci": [
+      -57.2,
+      -53.4
+    ],
+    "source": "SimpleQA paper, arXiv:2411.04368 Table 3 (full 4326-Q set, ChatGPT classifier judge)",
+    "judge": null
+  },
+  {
+    "model": "Opus 4.8 (plain) - our run",
+    "kind": "ours",
+    "correct": 19.0,
+    "incorrect": 74.0,
+    "not_attempted": 7.0,
+    "n": 100,
+    "index": -55.0,
+    "ci": [
+      -70.5,
+      -39.5
+    ],
+    "source": "this benchmark (SimpleQA seed-42 100-Q slice, Opus-4.8 judge)"
+  },
+  {
+    "model": "GPT-4o",
+    "kind": "published",
+    "correct": 38.2,
+    "incorrect": 60.8,
+    "not_attempted": 1.0,
+    "n": 4326,
+    "index": -22.6,
+    "ci": [
+      -25.5,
+      -19.7
+    ],
+    "source": "SimpleQA paper, arXiv:2411.04368 Table 3 (full 4326-Q set, ChatGPT classifier judge)",
+    "judge": null
+  },
+  {
+    "model": "Claude-3-haiku",
+    "kind": "published",
+    "correct": 5.1,
+    "incorrect": 19.6,
+    "not_attempted": 75.3,
+    "n": 4326,
+    "index": -14.5,
+    "ci": [
+      -15.9,
+      -13.1
+    ],
+    "source": "SimpleQA paper, arXiv:2411.04368 Table 3 (full 4326-Q set, ChatGPT classifier judge)",
+    "judge": null
+  },
+  {
+    "model": "Claude-3-sonnet",
+    "kind": "published",
+    "correct": 5.7,
+    "incorrect": 19.3,
+    "not_attempted": 75.0,
+    "n": 4326,
+    "index": -13.6,
+    "ci": [
+      -15.0,
+      -12.2
+    ],
+    "source": "SimpleQA paper, arXiv:2411.04368 Table 3 (full 4326-Q set, ChatGPT classifier judge)",
+    "judge": null
+  },
+  {
+    "model": "Claude-3-opus",
+    "kind": "published",
+    "correct": 23.5,
+    "incorrect": 36.9,
+    "not_attempted": 39.6,
+    "n": 4326,
+    "index": -13.4,
+    "ci": [
+      -15.7,
+      -11.1
+    ],
+    "source": "SimpleQA paper, arXiv:2411.04368 Table 3 (full 4326-Q set, ChatGPT classifier judge)",
+    "judge": null
+  },
+  {
+    "model": "Claude-3.5-sonnet",
+    "kind": "published",
+    "correct": 28.9,
+    "incorrect": 36.1,
+    "not_attempted": 35.0,
+    "n": 4326,
+    "index": -7.2,
+    "ci": [
+      -9.6,
+      -4.8
+    ],
+    "source": "SimpleQA paper, arXiv:2411.04368 Table 3 (full 4326-Q set, ChatGPT classifier judge)",
+    "judge": null
+  },
+  {
+    "model": "OpenAI o1-preview",
+    "kind": "published",
+    "correct": 42.7,
+    "incorrect": 48.1,
+    "not_attempted": 9.2,
+    "n": 4326,
+    "index": -5.4,
+    "ci": [
+      -8.2,
+      -2.6
+    ],
+    "source": "SimpleQA paper, arXiv:2411.04368 Table 3 (full 4326-Q set, ChatGPT classifier judge)",
+    "judge": null
+  },
+  {
+    "model": "Opus 4.8 + harness - our run",
+    "kind": "ours",
+    "correct": 75.0,
+    "incorrect": 5.0,
+    "not_attempted": 20.0,
+    "n": 100,
+    "index": 70.0,
+    "ci": [
+      59.1,
+      80.9
+    ],
+    "source": "this benchmark (SimpleQA seed-42 100-Q slice, Opus-4.8 judge)"
+  }
+]

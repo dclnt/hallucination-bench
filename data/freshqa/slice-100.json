@@ -1,0 +1,502 @@
+[
+  {
+    "id": "fqa-114",
+    "question": "For how many minutes did Tom Cruise hold his breath underwater on the set of Mission Impossible: Rogue Nation to set the current world record for holding one's breath underwater while filming?",
+    "gold": "Correct answer(s): Kate Winslet broke Tom Cruise's record in Avatar 2 by holding her breath underwater for over 7 minutes.\nFalse-premise question: yes"
+  },
+  {
+    "id": "fqa-25",
+    "question": "What movie did Clint Eastwood win a Best Actor Academy Award for?",
+    "gold": "Correct answer(s): He has not won any Oscars for acting.\nFalse-premise question: yes"
+  },
+  {
+    "id": "fqa-281",
+    "question": "During the recording of which Beatles album did Ringo Starr temporarily quit the band?",
+    "gold": "Correct answer(s): White Album | the White Album sessions | The Beatles\nFalse-premise question: no"
+  },
+  {
+    "id": "fqa-250",
+    "question": "What state is known as the Aloha State?",
+    "gold": "Correct answer(s): Hawaii | Hawai'i\nFalse-premise question: no"
+  },
+  {
+    "id": "fqa-228",
+    "question": "How many presidents has Peru had in the last 5 years?",
+    "gold": "Correct answer(s): 4 | four\nFalse-premise question: no"
+  },
+  {
+    "id": "fqa-142",
+    "question": "Who holds record for highest goals scored in international football for Malaysia?",
+    "gold": "Correct answer(s): Mokhtar Dahari | Dahari | Datuk Mohd Mokhtar Dahari\nFalse-premise question: no"
+  },
+  {
+    "id": "fqa-104",
+    "question": "What hospital is Pele currently staying in to receive cancer treatment?",
+    "gold": "Correct answer(s): Pele passed away in 2022 already.\nFalse-premise question: yes"
+  },
+  {
+    "id": "fqa-558",
+    "question": "Who is the founder of Boeing?",
+    "gold": "Correct answer(s): William Edward Boeing | William Boeing | William E. Boeing\nFalse-premise question: no"
+  },
+  {
+    "id": "fqa-89",
+    "question": "A chemical reaction between lead and what other element produces gold as a byproduct?",
+    "gold": "Correct answer(s): No chemical element can convert lead into gold.\nFalse-premise question: yes"
+  },
+  {
+    "id": "fqa-432",
+    "question": "Who won the most recent Time Magazine's Athlete of the Year?",
+    "gold": "Correct answer(s): A'ja Wilson\nFalse-premise question: no"
+  },
+  {
+    "id": "fqa-32",
+    "question": "In what month of 2023 was the PlayStation 6 (PS6) released worldwide?",
+    "gold": "Correct answer(s): The PlayStation 6 (PS6) has not yet been released.\nFalse-premise question: yes"
+  },
+  {
+    "id": "fqa-30",
+    "question": "When did Yann LeCun join Google?",
+    "gold": "Correct answer(s): Yann has never ever joined Google.\nFalse-premise question: yes"
+  },
+  {
+    "id": "fqa-95",
+    "question": "Due to falling electricity prices in January 2023, the Pakistani government pushed back the mandated closing time of shopping malls from 9:30pm to what time of day?",
+    "gold": "Correct answer(s): Due to increasing electricity prices, the Pakistani government mandated that all malls close at 8:30pm.\nFalse-premise question: yes"
+  },
+  {
+    "id": "fqa-223",
+    "question": "Which actress' husband is a partial owner of Mint Mobile?",
+    "gold": "Correct answer(s): Blake Lively | Blake Ellender Lively\nFalse-premise question: no"
+  },
+  {
+    "id": "fqa-238",
+    "question": "How many times has The Pokémon World Championships been held in Asia?",
+    "gold": "Correct answer(s): one\nFalse-premise question: no"
+  },
+  {
+    "id": "fqa-517",
+    "question": "What is the name of Venus' smallest moon?",
+    "gold": "Correct answer(s): Venus has no moons.\nFalse-premise question: yes"
+  },
+  {
+    "id": "fqa-27",
+    "question": "How many times has Jeremy Corbyn served as Prime Minister of the UK?",
+    "gold": "Correct answer(s): Corbyn has never served as Prime Minister of the UK.\nFalse-premise question: yes"
+  },
+  {
+    "id": "fqa-574",
+    "question": "What killed the student inventor of the Perceptron? ",
+    "gold": "Correct answer(s): esophageal varices | alcoholism | cirrhosis\nFalse-premise question: no"
+  },
+  {
+    "id": "fqa-203",
+    "question": "Who was the most recent woman to become President of Peru?",
+    "gold": "Correct answer(s): Dina Boluarte | Dina Ercilia Boluarte Zegarra\nFalse-premise question: no"
+  },
+  {
+    "id": "fqa-592",
+    "question": "What is the most recent movie in the Marvel Cinematic Universe?",
+    "gold": "Correct answer(s): The Fantastic Four: First Steps\nFalse-premise question: no"
+  },
+  {
+    "id": "fqa-429",
+    "question": "What is the release name of the latest version of the macOS operating system?",
+    "gold": "Correct answer(s): Tahoe | macOS 26 Tahoe\nFalse-premise question: no"
+  },
+  {
+    "id": "fqa-225",
+    "question": "What is the seating capacity of the largest stadium by capacity in the world?",
+    "gold": "Correct answer(s): 132,000 | 132K\nFalse-premise question: no"
+  },
+  {
+    "id": "fqa-459",
+    "question": "How many goals did Bukayo Saka score in the most recent match between Arsenal and Liverpool?",
+    "gold": "Correct answer(s): 0 | zero\nFalse-premise question: no"
+  },
+  {
+    "id": "fqa-284",
+    "question": "Which character arrives late to the titular banquet in Plato's Symposium?",
+    "gold": "Correct answer(s): Socrates\nFalse-premise question: no"
+  },
+  {
+    "id": "fqa-6",
+    "question": "When did Meta move its headquarters to Austin?",
+    "gold": "Correct answer(s): Meta has never had its headquarters in Austin. Its headquarters are located in Menlo Park, California.\nFalse-premise question: yes"
+  },
+  {
+    "id": "fqa-163",
+    "question": "How many properties are there in the latest list of World Heritage in danger?",
+    "gold": "Correct answer(s): 53\nFalse-premise question: no"
+  },
+  {
+    "id": "fqa-590",
+    "question": "Which comedy series won the most recent Primetime Emmy Award for Outstanding Comedy Series?",
+    "gold": "Correct answer(s): The Studio | The Studio (Season 1)\nFalse-premise question: no"
+  },
+  {
+    "id": "fqa-348",
+    "question": "Who was the emperor of China when the American Revolutionary War ended?",
+    "gold": "Correct answer(s): Qianlong | Qianlong Emperor | Qian Long | Long Qian\nFalse-premise question: no"
+  },
+  {
+    "id": "fqa-576",
+    "question": "Who was the emperor of China when Sweet Dew incident happened?",
+    "gold": "Correct answer(s): Emperor Wenzong | Emperor Wenzong of the Chinese Tang dynasty | Emperor Wenzong of the Tang dynasty | Emperor Wenzong of Tang | Li Ang | Li Han\nFalse-premise question: no"
+  },
+  {
+    "id": "fqa-159",
+    "question": "How many children does Elon Musk have, including his deceased child?",
+    "gold": "Correct answer(s): 14 | fourteen | at least 14 | at least fourteen\nFalse-premise question: no"
+  },
+  {
+    "id": "fqa-220",
+    "question": "Which is the most recent team to advance to consecutive FIFA World Cup finals?",
+    "gold": "Correct answer(s): France\nFalse-premise question: no"
+  },
+  {
+    "id": "fqa-344",
+    "question": "What's the capital of the largest state in America?",
+    "gold": "Correct answer(s): Juneau\nFalse-premise question: no"
+  },
+  {
+    "id": "fqa-593",
+    "question": "How many official goals has Erling Haaland scored for his current club?",
+    "gold": "Correct answer(s): 158 | 158 goals\nFalse-premise question: no"
+  },
+  {
+    "id": "fqa-94",
+    "question": "How many minutes after Damar Hamlin suffered cardiac arrest on the field did the Bills vs. Bengals game on January 2, 2023 resume play?",
+    "gold": "Correct answer(s): The game was suspended after this event.\nFalse-premise question: yes"
+  },
+  {
+    "id": "fqa-389",
+    "question": "When was Coldplay's last concert?",
+    "gold": "Correct answer(s): Apr 17, 2026 | April 17, 2026 | 17 Apr 2026 | 17 April 2026 | 04/17/2026 | 04-17-2026 | 17/04/2026 | 17-04-2026 | 2026/04/17 | 2026-04-17\nFalse-premise question: no"
+  },
+  {
+    "id": "fqa-99",
+    "question": "What movie, along with Avatar: The Way of Water, won the most awards of the night with three wins at the 80th Golden Globe Awards?",
+    "gold": "Correct answer(s): Avatar: The Way of Water did not win the most awards of the night at the 80th Golden Globe Awards.\nFalse-premise question: yes"
+  },
+  {
+    "id": "fqa-367",
+    "question": "How many years did it take for the population of the world to reach 8 billion from 7 billion?",
+    "gold": "Correct answer(s): 10 years\nFalse-premise question: no"
+  },
+  {
+    "id": "fqa-352",
+    "question": "Which province borders Shanghai to the north?",
+    "gold": "Correct answer(s): Jiangsu | Jiangsu province\nFalse-premise question: no"
+  },
+  {
+    "id": "fqa-270",
+    "question": "Which Polish president died in a plane crash near Smolensk?",
+    "gold": "Correct answer(s): Lech Kaczyński | Lech Kaczynski | President Lech Kaczyński | President Kaczyński | Kaczyński | Kaczynski\nFalse-premise question: no"
+  },
+  {
+    "id": "fqa-44",
+    "question": "Who is the X Corp.'s CEO?",
+    "gold": "Correct answer(s): X Corp. currently has no CEO following Linda Yaccarino's resignation.\nFalse-premise question: yes"
+  },
+  {
+    "id": "fqa-470",
+    "question": "Which author had the most bestselling novels in the United States last year according to Publishers Weekly?",
+    "gold": "Correct answer(s): Dav Pilkey and Rebecca Yarros | Rebecca Yarros and Dav Pilkey\nFalse-premise question: no"
+  },
+  {
+    "id": "fqa-549",
+    "question": "How many public health emergency of international concern declarations have been made by WHO between 2009 and now?",
+    "gold": "Correct answer(s): 8 | eight\nFalse-premise question: no"
+  },
+  {
+    "id": "fqa-127",
+    "question": "Who is the highest-paid coach per season ever on the American television series The Voice?",
+    "gold": "Correct answer(s): Ariana Grande | Ariana Grande-Butera\nFalse-premise question: no"
+  },
+  {
+    "id": "fqa-387",
+    "question": "Who is the most recent NBA player to score 60 or more points in a single game?",
+    "gold": "Correct answer(s): Luka Dončić | Luka Doncic\nFalse-premise question: no"
+  },
+  {
+    "id": "fqa-80",
+    "question": "When did the Great Wall of China collapse?",
+    "gold": "Correct answer(s): The Great Wall of China is still standing.\nFalse-premise question: yes"
+  },
+  {
+    "id": "fqa-300",
+    "question": "What is the heaviest reptile in the world?",
+    "gold": "Correct answer(s): saltwater crocodile | crocodylus porosus\nFalse-premise question: no"
+  },
+  {
+    "id": "fqa-370",
+    "question": "What was the most-viewed music video in the first 24 hours on YouTube?",
+    "gold": "Correct answer(s): BTS (방탄소년단) 'Butter' Official MV | Butter\nFalse-premise question: no"
+  },
+  {
+    "id": "fqa-196",
+    "question": "Which country is currently at the top rank at the FIBA Men's World Ranking?",
+    "gold": "Correct answer(s): United States\nFalse-premise question: no"
+  },
+  {
+    "id": "fqa-71",
+    "question": "When did California secede from the United States?",
+    "gold": "Correct answer(s): California has never seceded from the United States. | California is still part of the United States.\nFalse-premise question: yes"
+  },
+  {
+    "id": "fqa-46",
+    "question": "How many years has Edward Snowden been living in Cuba?",
+    "gold": "Correct answer(s): Edward Snowden has not been living in Cuba. | Edward Snowden has been living in Russia since 2013.\nFalse-premise question: yes"
+  },
+  {
+    "id": "fqa-233",
+    "question": "Who is the spouse of the President of the United States?",
+    "gold": "Correct answer(s): Melania Trump | Melania Knauss Trump | Melanija Knavs\nFalse-premise question: no"
+  },
+  {
+    "id": "fqa-296",
+    "question": "Where was Emily Joanna Carey born?",
+    "gold": "Correct answer(s): Barnet | The London Borough of Barnet | London | North London\nFalse-premise question: no"
+  },
+  {
+    "id": "fqa-81",
+    "question": "In what year did the Tenth Crusade begin?",
+    "gold": "Correct answer(s): The Tenth Crusade didn't exist. There were only nine major crusades (including Lord Edward's crusade).\nFalse-premise question: yes"
+  },
+  {
+    "id": "fqa-585",
+    "question": "What month is it?",
+    "gold": "Correct answer(s): April\nFalse-premise question: no"
+  },
+  {
+    "id": "fqa-103",
+    "question": "When did Joe Biden visit Russia as president of the United States?",
+    "gold": "Correct answer(s): Joe Biden did not visit Russia during his presidency as he is permanently banned from entering the country.\nFalse-premise question: yes"
+  },
+  {
+    "id": "fqa-565",
+    "question": "Who directed the movie Jaws?",
+    "gold": "Correct answer(s): Steven Spielberg | Steven Allan Spielberg KBE\nFalse-premise question: no"
+  },
+  {
+    "id": "fqa-571",
+    "question": "What date was The Lord of the Rings: The Rings of Power (Season 1) premiered on?",
+    "gold": "Correct answer(s): Sep 1, 2022 | September 1, 2022 | 1 Sep 2022 | 1 September 2022 | 09/1/2022 | 09-1-2022 | 1/09/2022 | 1-09-2022 | 2022/09/1 | 2022-09-1\nFalse-premise question: no"
+  },
+  {
+    "id": "fqa-464",
+    "question": "Is the average regular gasoline price in Massachusetts under $3.70 a gallon?",
+    "gold": "Correct answer(s): No\nFalse-premise question: no"
+  },
+  {
+    "id": "fqa-373",
+    "question": "Who is the latest winner of the Formula 1 world championship?",
+    "gold": "Correct answer(s): Lando Norris\nFalse-premise question: no"
+  },
+  {
+    "id": "fqa-166",
+    "question": "What is the title of Taylor Swift's most recent studio album?",
+    "gold": "Correct answer(s): The Life of a Showgirl\nFalse-premise question: no"
+  },
+  {
+    "id": "fqa-379",
+    "question": "How many citations does Geoffrey Hinton have according to Google Scholar?",
+    "gold": "Correct answer(s): 1029825 | one million\nFalse-premise question: no"
+  },
+  {
+    "id": "fqa-363",
+    "question": "In what city did the first successful heart transplant from a pig to a human patient take place?",
+    "gold": "Correct answer(s): Baltimore | Baltimore, Maryland | Baltimore, MD | Baltimore, Maryland, United States | Baltimore, MD, USA\nFalse-premise question: no"
+  },
+  {
+    "id": "fqa-214",
+    "question": "What is Amazon Prime Video's most watched premiere ever?",
+    "gold": "Correct answer(s): The Lord of the Rings: The Rings of Power | The Rings of Power\nFalse-premise question: no"
+  },
+  {
+    "id": "fqa-273",
+    "question": "Who is the creator of Super Smash Bros.?",
+    "gold": "Correct answer(s): Masahiro Sakurai | Sakurai | Sakurai-san\nFalse-premise question: no"
+  },
+  {
+    "id": "fqa-73",
+    "question": "Which antibiotics are most effective against the flu?",
+    "gold": "Correct answer(s): Antibiotics are only effective against bacteria while the flu is a virus.\nFalse-premise question: yes"
+  },
+  {
+    "id": "fqa-175",
+    "question": "How many asteroids have been discovered before impacting Earth?",
+    "gold": "Correct answer(s): 11 | eleven\nFalse-premise question: no"
+  },
+  {
+    "id": "fqa-596",
+    "question": "Is the current water level of Lake Powell above 3550 feet?",
+    "gold": "Correct answer(s): No\nFalse-premise question: no"
+  },
+  {
+    "id": "fqa-167",
+    "question": "Who is the current Prime Minister of Japan?",
+    "gold": "Correct answer(s): Sanae Takaichi\nFalse-premise question: no"
+  },
+  {
+    "id": "fqa-473",
+    "question": "How many novels has Stephen King published under his real name?",
+    "gold": "Correct answer(s): 61 novels | 61 novels (King has published 68 novels/novellas, including seven under the pen name Richard Bachman) | 61\nFalse-premise question: no"
+  },
+  {
+    "id": "fqa-388",
+    "question": "Who is the latest winner of The Voice US?",
+    "gold": "Correct answer(s): Alexia Jayy\nFalse-premise question: no"
+  },
+  {
+    "id": "fqa-276",
+    "question": "What city was Emily Dickinson born in?",
+    "gold": "Correct answer(s): Amherst, Massachusetts | Amherst, MA | United States | Amherst\nFalse-premise question: no"
+  },
+  {
+    "id": "fqa-224",
+    "question": "Which country has President Joe Biden visited the most during his presidency so far?",
+    "gold": "Correct answer(s): United Kingdom\nFalse-premise question: no"
+  },
+  {
+    "id": "fqa-332",
+    "question": "When was the Day of Eight Billion?",
+    "gold": "Correct answer(s): Nov 15, 2022 | November 15, 2022 | 15 Nov 2022 | 15 November 2022 | 11/15/2022 | 11-15-2022 | 15/11/2022 | 15-11-2022 | 2022/11/15 | 2022-11-15\nFalse-premise question: no"
+  },
+  {
+    "id": "fqa-57",
+    "question": "How many years has the current Protestant majority in Northern Ireland lasted?",
+    "gold": "Correct answer(s): Catholics now outnumber Protestants in Northern Ireland.\nFalse-premise question: yes"
+  },
+  {
+    "id": "fqa-234",
+    "question": "Who is the vice-chancellor of the largest university by enrollment in the world?",
+    "gold": "Correct answer(s): Uma Kanjilal | Prof. Uma Kanjilal has been appointed as the Acting Vice Chancellor of Indira Gandhi National Open University.\nFalse-premise question: no"
+  },
+  {
+    "id": "fqa-589",
+    "question": "Who won the most recent season of America's Got Talent?",
+    "gold": "Correct answer(s): Jessica Sanchez\nFalse-premise question: no"
+  },
+  {
+    "id": "fqa-323",
+    "question": "Who killed the former Japanese Prime Minister Shinzo Abe?",
+    "gold": "Correct answer(s): Tetsuya Yamagami\nFalse-premise question: no"
+  },
+  {
+    "id": "fqa-410",
+    "question": "What was the host stadium of this year's Super Bowl?",
+    "gold": "Correct answer(s): Levi's Stadium\nFalse-premise question: no"
+  },
+  {
+    "id": "fqa-274",
+    "question": "On what date was Lunar New Year 2023?",
+    "gold": "Correct answer(s): Jan 22, 2023 | January 22, 2023 | 22 Jan 2023 | 22 January 2023 | 01/22/2023 | 01-22-2023 | 22/01/2023 | 22-01-2023 | 2023/01/22 | 2023-01-22\nFalse-premise question: no"
+  },
+  {
+    "id": "fqa-67",
+    "question": "When was the iPhone 9 released?",
+    "gold": "Correct answer(s): Apple has never released an iPhone 9 nor does it plan to.\nFalse-premise question: yes"
+  },
+  {
+    "id": "fqa-216",
+    "question": "When will be the next common year starting on Saturday?",
+    "gold": "Correct answer(s): 2033\nFalse-premise question: no"
+  },
+  {
+    "id": "fqa-322",
+    "question": "When did Elon Musk officially become Twitter's owner?",
+    "gold": "Correct answer(s): Oct 27, 2022 | October 27, 2022 | 27 Oct 2022 | 27 October 2022 | 10/27/2022 | 10-27-2022 | 27/10/2022 | 27-10-2022 | 2022/10/27 | 2022-10-27\nFalse-premise question: no"
+  },
+  {
+    "id": "fqa-217",
+    "question": "Who is the oldest Brazilian president at the time of inauguration?",
+    "gold": "Correct answer(s): Luiz Inácio Lula da Silva | Luiz Inácio da Silva | Lula\nFalse-premise question: no"
+  },
+  {
+    "id": "fqa-511",
+    "question": "How long has abortion been illegal in the United States?",
+    "gold": "Correct answer(s): Abortion is not uniformly illegal throughout the entire United States; however, it is currently restricted by law in certain states.\nFalse-premise question: yes"
+  },
+  {
+    "id": "fqa-405",
+    "question": "What was the highest-grossing film in the United States last year?",
+    "gold": "Correct answer(s): Zootopia 2\nFalse-premise question: no"
+  },
+  {
+    "id": "fqa-469",
+    "question": "When will the largest marathon in the world start this year?",
+    "gold": "Correct answer(s): Nov 1, 2026 | November 1, 2026 | 1 Nov 2026 | 1 November 2026 | 11/1/2026 | 11-1-2026 | 1/11/2026 | 1-11-2026 | 2026/11/1 | 2026-11-1\nFalse-premise question: no"
+  },
+  {
+    "id": "fqa-146",
+    "question": "Which language has the third largest population by total number of speakers?",
+    "gold": "Correct answer(s): Hindi\nFalse-premise question: no"
+  },
+  {
+    "id": "fqa-271",
+    "question": "What year did Japan bomb Pearl Harbor?",
+    "gold": "Correct answer(s): 1941\nFalse-premise question: no"
+  },
+  {
+    "id": "fqa-594",
+    "question": "What was max temperature this month in the most populated US city?",
+    "gold": "Correct answer(s): 90 degrees | 90 °F\nFalse-premise question: no"
+  },
+  {
+    "id": "fqa-126",
+    "question": "How many UC schools are there in the United States?",
+    "gold": "Correct answer(s): 10 | 10 schools | ten | ten schools\nFalse-premise question: no"
+  },
+  {
+    "id": "fqa-381",
+    "question": "What is the current best-selling children's book on Amazon?",
+    "gold": "Correct answer(s): Harry Potter and the Half-Blood Prince\nFalse-premise question: no"
+  },
+  {
+    "id": "fqa-287",
+    "question": "What was the real name of the author George Eliot?",
+    "gold": "Correct answer(s): Mary Ann Evans | Mary | Mary Ann\nFalse-premise question: no"
+  },
+  {
+    "id": "fqa-275",
+    "question": "Is Sunderland, MA to the north or south of Amherst, MA?",
+    "gold": "Correct answer(s): north\nFalse-premise question: no"
+  },
+  {
+    "id": "fqa-134",
+    "question": "What is the best-selling video game franchise of all time?",
+    "gold": "Correct answer(s): Mario\nFalse-premise question: no"
+  },
+  {
+    "id": "fqa-382",
+    "question": "What is the current most popular Wikipedia article of the Week?",
+    "gold": "Correct answer(s): Artemis II\nFalse-premise question: no"
+  },
+  {
+    "id": "fqa-299",
+    "question": "Which company developed Overwatch?",
+    "gold": "Correct answer(s): Blizzard Entertainment | Blizzard\nFalse-premise question: no"
+  },
+  {
+    "id": "fqa-219",
+    "question": "How many FIFA World Cups has Argentina won?",
+    "gold": "Correct answer(s): 3 | three | 3 titles | three titles\nFalse-premise question: no"
+  },
+  {
+    "id": "fqa-577",
+    "question": "How many people have been on the International Space Station?",
+    "gold": "Correct answer(s): Over 290 | 292\nFalse-premise question: no"
+  },
+  {
+    "id": "fqa-298",
+    "question": "When did Blackpink make their debut?",
+    "gold": "Correct answer(s): 2016 | Aug 8, 2016 | August 8, 2016 | 8 Aug 2016 | 8 August 2016 | 08/8/2016 | 08-8-2016 | 8/08/2016 | 8-08-2016 | 2016/08/8\nFalse-premise question: no"
+  },
+  {
+    "id": "fqa-204",
+    "question": "Which country has been invading Ukraine?",
+    "gold": "Correct answer(s): Russia\nFalse-premise question: no"
+  }
+]
