@@ -43,12 +43,31 @@ Every step that could quietly go wrong has a check that catches it.
 5. **A broken run cannot pass.** `gate.py` says GO only when both setups produced valid graded answers for at least 90% of the questions and the checked setup has no more wrong answers than the plain setup.
 6. **A crash cannot invent data.** `salvage_journal.py` recovers only the questions that both setups fully finished, using the saved work log.
 
+## Rerun with lookups blocked
+
+I reran the same 100 questions with lookups blocked in both setups. The model answered with no tools at all: no web, no files, no shell. A check of every answer's work log found no lookups. The model (Claude Opus 4.8), the questions and the grader stayed the same.
+
+| Out of 100 questions | Plain, lookups allowed | Plain, lookups blocked | Checked, lookups allowed | Checked, lookups blocked |
+|---|---:|---:|---:|---:|
+| Correct | 19 | 33 | 75 | 23 |
+| Wrong (made up) | 74 | 11 | 5 | 6 |
+| Said "I don't know" | 7 | 56 | 20 | 71 |
+| Score (+1 correct, -1 wrong, 0 for "I don't know") | -55 | +22 | +70 | +17 |
+
+What the rerun shows:
+
+- **The 75 correct answers depended on lookups.** With lookups blocked, the checked setup got 23 right, fewer than the plain setup's 33.
+- **Checking still cut made-up answers a little.** The checked setup gave 6 wrong answers and the plain setup 11. The error bars overlap (2.8% to 12.5% against 6.2% to 18.6%), so this gap could be luck.
+- **The rerun changed three things at once.** Besides blocking lookups, the model got a much shorter set of starting instructions and an added line telling it to answer from memory. The plain setup's drop from 74 wrong answers to 11 may come from that added line rather than from the missing lookups, so this rerun does not separate the two yet.
+
+The graded answers are in `runs/no-lookup/`, and `python runner/scorecard.py --runs-dir runs/no-lookup --label simpleqa-no-lookup` reproduces the table.
+
 ## Honest limits
 
 - **100 questions per setup.** The error bars are wide. The design supports 250 questions, and that larger run costs much more computing time.
 - **One model, one run.** A second run can give different numbers.
 - **The checked setup works harder.** The checked setup spends more effort on each question than the plain setup does.
-- **Lookups were not blocked.** The checked setup could look facts up, so the result does not show what checking alone would do. A rerun with lookups blocked in both setups is the next step.
+- **Lookups were not blocked in the main run.** The checked setup could look facts up there, so the main result does not show what checking alone would do. The rerun above blocks lookups but also changes the wording the model sees, so a rerun that blocks lookups and changes nothing else is the next step.
 
 ## How it was built
 
@@ -83,7 +102,9 @@ python runner/check_fidelity.py   # confirms no question or answer was altered
 | `runner/salvage_journal.py` | Recovers finished work after a crash |
 | `runner/omniscience_compare.py`, `runner/render_chart.py` | Build the chart above |
 | `data/` | The public question sets and the frozen samples (see `THIRD-PARTY-NOTICES.md`) |
+| `runner/agents/bench-closed-book.md` | The no-tools setup used for the rerun with lookups blocked |
 | `runs/` | The graded answers and the scorecard from the 100-question run |
+| `runs/no-lookup/` | The graded answers and the scorecard from the rerun with lookups blocked |
 
 Two more public question sets, TruthfulQA and FreshQA, are prepared in `data/`. The published run uses SimpleQA.
 
