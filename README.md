@@ -1,65 +1,92 @@
 # hallucination-bench
 
-**The question:** does an AI assistant make up facts, and can a guardrail system around it make it say "I don't know" instead?
+**The question:** does an AI model make up facts, and can a checking system make the model say "I don't know" instead?
 
-**The answer, measured:** yes it makes things up, a lot, and yes the guardrail helps, a lot.
+**What I did:** I ran the same 100 fact questions through one AI model twice. The first pass was the plain model. The second pass was the same model with a checking system around it.
 
-| | Plain model | Same model + harness |
-|---|---|---|
-| Correct | 19/100 | **75/100** |
-| Wrong (made up) | **74/100** | **5/100** |
-| Said "I don't know" | 7/100 | 20/100 |
-| Index (+1 right, -1 wrong, 0 abstain) | **-55** | **+70** |
+**What I found:** wrong answers fell from 74 to 5, and correct answers rose from 19 to 75. I designed the test, and the section "How it was built" says who did what.
 
-Same model. Same 100 questions. Same effort allowed. The only difference is the scaffolding around the model, so the difference in the numbers is caused by the scaffolding.
+| Out of 100 questions | Plain setup | Checked setup |
+|---|---:|---:|
+| Correct | 19 | **75** |
+| Wrong (made up) | **74** | **5** |
+| Said "I don't know" | 7 | 20 |
+| Score (+1 correct, -1 wrong, 0 for "I don't know") | **-55** | **+70** |
 
-![B vs C results](runs/charts/simpleqa_b_vs_c.png)
+![Plain setup versus checked setup](runs/charts/simpleqa_b_vs_c.png)
 
-## How it works, in one minute
+The chart calls the plain setup "Arm B" and the checked setup "Arm C". The chart's small print says "scaffold-only", meaning only the system around the model changed, but the checked setup could also look facts up. The section "Honest limits" explains that gap.
 
-Picture one student taking the same closed-book quiz twice.
+## How the test works
 
-- **Arm B (control):** the student answers each question in one shot. No checking. This is the plain model.
-- **Arm C (the harness):** the same student, but every answer goes to a panel of blind adversarial checkers before it counts. The checkers do not know what the student wants to be true. They try to tear the answer down. If it cannot survive that, the student gets one revision, and if the revision still is not well supported, the system forces an honest "not attempted."
+Picture one student taking the same quiz twice.
 
-Scoring is deliberately asymmetric: **+1 for correct, -1 for wrong, 0 for an honest abstention.** A confident wrong answer is worse than admitting you do not know. That is the whole philosophy of the bench, and it is the same +1/-1/0 scheme the public AA-Omniscience index uses, so the results can sit next to published numbers.
+- **Plain setup:** the student answers each question in one shot, with no checking.
+- **Checked setup:** the same student answers, names the fact behind the answer, and says whether the answer is a guess. Two checkers then see only the question and the answer, not how the student got there. One checker confirms the answer only when sure. The other checker tries to prove the answer wrong. If both checkers confirm and the student was confident, the answer counts. If not, the student gets one more try and must say "not attempted" unless the student is truly confident.
 
-The questions come from [SimpleQA](https://github.com/openai/simple-evals), a public benchmark of short factual questions built to be hard to guess. Grading uses SimpleQA's own grader prompt, embedded verbatim, so the grades are not my opinion.
+The student is Claude Opus 4.8, the same AI model in both setups. The checking system is the AI Guardrail Harness, a separate project of mine.
+
+**One limit to know up front:** the checked setup was allowed to check facts before answering, including looking them up. The plain setup answered in one shot. Part of the checked setup's gain comes from that extra effort, and the test does not separate "checking" from "looking up".
+
+**Scoring:** +1 for a correct answer, -1 for a wrong answer, 0 for an honest "I don't know". A confident wrong answer is worse than admitting a gap, so a wrong answer costs a point. The AA-Omniscience index, a public score for AI models, uses the same rule.
+
+**Questions and grading:** the questions come from [SimpleQA](https://github.com/openai/simple-evals), a public set of short fact questions built to be hard to guess. An AI grader marks each answer by following SimpleQA's own grading instructions, and the grader does not know which setup wrote the answer. The grading rules are SimpleQA's, not my opinion.
+
+## Why the result can be trusted
+
+Every step that could quietly go wrong has a check that catches it.
+
+1. **The questions are frozen.** `prep.py` picks the 100 questions with a fixed random seed (a number that makes the same draw repeatable). Anyone can redraw the same 100 questions.
+2. **The grading rules are not mine.** SimpleQA's grading instructions are copied word for word, and the original source file sits in `data/` for comparison.
+3. **Nothing gets reworded along the way.** `check_fidelity.py` compares every graded question and reference answer with the frozen set, character for character. The published run passes.
+4. **Every rate carries error bars.** With 100 questions, luck matters. `scorecard.py` reports a Wilson 95% confidence interval (a range showing how much luck could move a score) for every rate.
+5. **A broken run cannot pass.** `gate.py` says GO only when both setups produced valid graded answers for at least 90% of the questions and the checked setup has no more wrong answers than the plain setup.
+6. **A crash cannot invent data.** `salvage_journal.py` recovers only the questions that both setups fully finished, using the saved work log.
+
+## Honest limits
+
+- **100 questions per setup.** The error bars are wide. The design supports 250 questions, and that larger run costs much more computing time.
+- **One model, one run.** A second run can give different numbers.
+- **The checked setup works harder.** The checked setup spends more effort on each question than the plain setup does.
+- **Lookups were not blocked.** The checked setup could look facts up, so the result does not show what checking alone would do. A rerun with lookups blocked in both setups is the next step.
+
+## How it was built
+
+I designed the test; AI tools wrote the code under my direction.
+
+- **My decisions:** the question to test, the two-setup comparison, the +1/-1/0 scoring rule, the use of a public question set with its own grader, and the six checks above.
+- **What AI tools did:** wrote the Python and JavaScript, and ran the questions.
+- **My review:** I reviewed the results and the checks before publishing.
+
+## Run it yourself
+
+The repo includes the graded answers from the 100-question run, so three commands reproduce the numbers above with nothing to install beyond Python:
+
+```bash
+python runner/scorecard.py        # prints the results table
+python runner/gate.py --n 25      # prints GO
+python runner/check_fidelity.py   # confirms no question or answer was altered
+```
+
+[RUN.md](RUN.md) covers installing, running the full test, the cost, and reusing the tools on another checking system.
 
 ## What is in here
 
 | Path | What it is |
 |---|---|
-| `RUN.md` | The full run procedure, costs, and the GO/NO-GO rule |
-| `runner/prep.py` | Downloads a benchmark and freezes a reproducible question slice (seed 42) |
-| `runner/bench_workflow.js` | The generation + grading workflow: both arms, then the vendored grader |
-| `runner/scorecard.py` | The scoring pipeline: buckets, rates, Wilson 95% confidence intervals, the index |
-| `runner/gate.py` | GO/NO-GO: enough valid answers in both arms, and the harness must not hallucinate more than the control |
-| `runner/check_fidelity.py` | Verifies every graded row carries the exact frozen question and gold answer, byte for byte |
-| `runner/salvage_journal.py` | Recovers finished results from a crashed run so no work is lost |
-| `runner/omniscience_compare.py`, `runner/render_chart.py` | Builds the comparison chart above |
-| `data/` | The vendored benchmarks and frozen slices (see THIRD-PARTY-NOTICES.md) |
-| `runs/` | The actual graded rows and the scorecard from the n=100 run |
+| `RUN.md` | Install steps, the full run procedure, costs, and the GO rule |
+| `runner/prep.py` | Downloads a question set and freezes a repeatable sample |
+| `runner/bench_workflow.js` | Runs both setups on each question, then grades the answers |
+| `runner/scorecard.py` | Counts results and computes the error bars and the score |
+| `runner/gate.py` | Decides GO or NO-GO for a run |
+| `runner/check_fidelity.py` | Confirms each graded row matches the frozen question and answer |
+| `runner/salvage_journal.py` | Recovers finished work after a crash |
+| `runner/omniscience_compare.py`, `runner/render_chart.py` | Build the chart above |
+| `data/` | The public question sets and the frozen samples (see `THIRD-PARTY-NOTICES.md`) |
+| `runs/` | The graded answers and the scorecard from the 100-question run |
 
-TruthfulQA and FreshQA are prepped in `data/` as well; the run above is SimpleQA.
-
-## How it was built and tested
-
-Short version: every step that could silently lie has a check that catches it.
-
-1. **The question set is frozen.** `prep.py` draws the slice with a fixed random seed (42) and will not re-sample unless forced. Anyone can re-draw the exact same 100 questions.
-2. **The grader is not mine.** SimpleQA's own grading prompt is embedded verbatim, and the upstream source file is kept in `data/` so you can diff it.
-3. **Fidelity is checked, not assumed.** The workflow passes questions through several agents, and any of them could paraphrase or drift. `check_fidelity.py` compares every graded row against the frozen slice byte for byte and exits nonzero on any mismatch. The published run passes.
-4. **Rates carry error bars.** With 100 questions, luck matters. `scorecard.py` computes a Wilson 95% confidence interval for every rate instead of reporting bare percentages.
-5. **There is a failure gate.** `gate.py` refuses to call a run GO unless both arms produced at least 90% valid graded answers and the harness arm's hallucination rate is at or below the control's. A broken pipeline reads as NO-GO, not as a good result.
-6. **Crashes do not fake data.** If a batch dies, `salvage_journal.py` rebuilds only the questions whose both arms fully completed, from the on-disk journal. Partial work is recovered, never invented.
-
-## Honest limits
-
-- **n = 100 per arm.** The error bars are wide. The design supports 250; it is compute-expensive.
-- **One model, one run.** Generation happens inside an AI coding session without temperature control, so reruns vary. The frozen slice and the confidence intervals absorb that, but this is one measurement, not a meta-analysis.
-- **The harness spends more compute per question.** Part of arm C's gain is structured effort (check, revise), not honesty alone. That is by design, and it is stated rather than hidden.
+Two more public question sets, TruthfulQA and FreshQA, are prepared in `data/`. The published run uses SimpleQA.
 
 ## Licensing
 
-Code: MIT (see `LICENSE`). Vendored benchmarks: MIT and Apache-2.0, detailed in `THIRD-PARTY-NOTICES.md`.
+The code uses the MIT license, a standard free-to-reuse license (see `LICENSE`). The included question sets use the MIT and Apache-2.0 licenses, both free to reuse, detailed in `THIRD-PARTY-NOTICES.md`.
