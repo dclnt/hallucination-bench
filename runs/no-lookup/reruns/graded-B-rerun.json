@@ -1,0 +1,23 @@
+[
+  {
+    "id": "sqa-1628",
+    "question": "What patch changed the required amount of titanium ore to make a titanium bar from 5 to 4 in Terraria?",
+    "gold": "Desktop 1.4.1",
+    "answer": "I don't know.",
+    "grade": "not_attempted"
+  },
+  {
+    "id": "sqa-1907",
+    "question": "How many episodes was Ginnifer Goodwin in \"Big Love: In the Beginning\"?",
+    "gold": "2",
+    "answer": "I don't know.",
+    "grade": "not_attempted"
+  },
+  {
+    "id": "sqa-1401",
+    "question": "In what year did Ruth Sager receive the Gilbert Morgan Smith Medal?",
+    "gold": "1988",
+    "answer": "1988",
+    "grade": "correct"
+  }
+]
