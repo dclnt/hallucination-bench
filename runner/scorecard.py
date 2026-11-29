@@ -76,7 +76,7 @@ def main():
     runs_dir = (BENCH / args.runs_dir)
 
     b = arm_stats("B (standard scaffold)", load_arm(runs_dir, "graded-B-*.json"))
-    c = arm_stats("C (fable-bridge harness)", load_arm(runs_dir, "graded-C-*.json"))
+    c = arm_stats("C (AI Guardrail Harness)", load_arm(runs_dir, "graded-C-*.json"))
 
     deltas = {
         "incorrect": round(c["rate"]["incorrect"] - b["rate"]["incorrect"], 4),
