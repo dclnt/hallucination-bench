@@ -63,7 +63,7 @@ The first run let the checked setup look facts up. I reran the same 100 question
 - **The checked setup said "I don't know" more often,** 71 times against 56.
 - **The two runs are not a clean pair.** The rerun also gave both setups less background text before each question and an added instruction to answer from memory. The plain setup's wrong answers fell from 74 to 11 between the runs, and the rerun cannot say which of the three changes caused that fall.
 
-The rerun's graded answers and scorecard are in `runs/no-lookup/`.
+The rerun's graded answers and scorecard are in `runs/no-lookup/`, and `python runner/scorecard.py --runs-dir runs/no-lookup --label simpleqa-no-lookup` reproduces the table.
 
 ## Honest limits
 
@@ -106,6 +106,7 @@ python runner/check_fidelity.py   # confirms no question or answer was altered
 | `runner/salvage_journal.py` | Recovers finished work after a crash |
 | `runner/omniscience_compare.py`, `runner/render_chart.py` | Build the chart above |
 | `data/` | The public question sets and the frozen samples (see `THIRD-PARTY-NOTICES.md`) |
+| `runner/agents/bench-closed-book.md` | The no-tools setup used for the rerun with lookups blocked |
 | `runs/` | The graded answers and the scorecard from the first 100-question run |
 | `runs/no-lookup/` | The graded answers and the scorecard from the rerun with lookups blocked |
 
