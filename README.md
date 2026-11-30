@@ -6,11 +6,15 @@
 
 **What I found:** in the cleanest run, with web search and other tools turned off for both setups, the checked setup gave 5 wrong answers against the plain setup's 34, a gap that luck is unlikely to explain. The checked setup also gave fewer correct answers, 29 against 47, and said "I don't know" 66 times against 19. With web search allowed, the checked setup did better on both counts: 91 correct against 67, and 1 wrong against 30. Two of the checked setup's no-tools answers still drew on outside help, and the section "Clean rerun: only the lookups change" gives the counts without them.
 
-**How I got there:** in the first run, wrong answers fell from 74 to 5, and correct answers rose from 19 to 75. That run did not block either setup from looking facts up, so the first run cannot separate checking from looking up. A second run blocked lookups but changed two other things at the same time. The third run, the clean rerun, changed only whether web search was allowed. The runs did not all use the same amount of background text, so compare the two setups inside one run, not across runs.
+**How I got there:** in the first run, wrong answers fell from 74 to 5, and correct answers rose from 19 to 75. That run did not block either setup from looking facts up, so the first run cannot separate checking from looking up. A second run blocked lookups but changed two other things at the same time. The third run, the clean rerun, ran both setups with and without web search and kept everything else the same. The runs did not all use the same amount of background text, so compare the two setups inside one run, not across runs.
 
 I designed the test, and the section "How it was built" says who did what.
 
-The table and chart show the first run.
+![Clean rerun: plain setup against checked setup, with no tools and with web search](runs/charts/simpleqa_clean_rerun.png)
+
+The chart shows the clean rerun. Each bar counts answers out of 100 questions, and each thin line shows the range that luck could cover.
+
+The table below shows the first run.
 
 | Out of 100 questions | Plain setup | Checked setup |
 |---|---:|---:|
@@ -18,10 +22,6 @@ The table and chart show the first run.
 | Wrong (made up) | **74** | **5** |
 | Said "I don't know" | 7 | 20 |
 | Score (+1 correct, -1 wrong, 0 for "I don't know") | **-55** | **+70** |
-
-![Plain setup versus checked setup](runs/charts/simpleqa_b_vs_c.png)
-
-The chart calls the plain setup "Arm B" and the checked setup "Arm C". The chart's small print says "scaffold-only", meaning only the system around the model changed, but the first run did not block lookups. The section "Honest limits" explains that gap.
 
 ## How the test works
 
@@ -135,7 +135,8 @@ python runner/check_fidelity.py   # confirms no question or answer was altered
 | `runner/gate.py` | Decides GO or NO-GO for a run |
 | `runner/check_fidelity.py` | Confirms each graded row matches the frozen question and answer |
 | `runner/salvage_journal.py` | Recovers finished work after a crash |
-| `runner/omniscience_compare.py`, `runner/render_chart.py` | Build the chart above |
+| `runner/render_clean_chart.py` | Draws the clean rerun chart above |
+| `runner/omniscience_compare.py`, `runner/render_chart.py` | Build the first run's chart, `runs/charts/simpleqa_b_vs_c.png` |
 | `data/` | The public question sets and the frozen samples (see `THIRD-PARTY-NOTICES.md`) |
 | `runner/agents/bench-closed-book.md` | The no-tools setup used for the rerun with lookups blocked |
 | `runs/` | The graded answers and the scorecard from the first 100-question run |
