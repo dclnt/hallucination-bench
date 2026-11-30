@@ -31,7 +31,7 @@
       "aa_index": 0.22
     },
     {
-      "arm": "C (fable-bridge harness)",
+      "arm": "C (AI Guardrail Harness)",
       "n": 100,
       "counts": {
         "correct": 23,

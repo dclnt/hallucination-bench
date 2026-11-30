@@ -49,7 +49,7 @@ def main():
     points = []
     card = json.loads((RUNS / "scorecard.json").read_text(encoding="utf-8"))
     arm_label = {"B (standard scaffold)": "Opus 4.8 (plain) - our run",
-                 "C (fable-bridge harness)": "Opus 4.8 + harness - our run"}
+                 "C (AI Guardrail Harness)": "Opus 4.8 + harness - our run"}
     for arm in card["arms"]:
         n = arm["n"]; r = arm["rate"]
         idx, lo, hi = index_ci(r["correct"], r["incorrect"], n)
