@@ -4,7 +4,9 @@
 
 **What I did:** I ran the same 100 fact questions through one AI model twice. The first pass was the plain model. The second pass was the same model with a checking system around it.
 
-**What I found:** in the first run, wrong answers fell from 74 to 5, and correct answers rose from 19 to 75. That run did not block either setup from looking facts up. In a rerun with lookups blocked, the big lead did not hold: the checked setup still made fewer wrong answers (6 against 11), but that gap is small enough for luck to explain.
+**What I found:** in the cleanest run, with web search and other tools turned off for both setups, the checked setup gave 5 wrong answers against the plain setup's 34, a gap that luck is unlikely to explain. The checked setup also gave fewer correct answers, 29 against 47, and said "I don't know" 66 times against 19. With web search allowed, the checked setup did better on both counts: 91 correct against 67, and 1 wrong against 30. Two of the checked setup's no-tools answers still drew on outside help, and the section "Clean rerun: only the lookups change" gives the counts without them.
+
+**How I got there:** in the first run, wrong answers fell from 74 to 5, and correct answers rose from 19 to 75. That run did not block either setup from looking facts up, so the first run cannot separate checking from looking up. A second run blocked lookups but changed two other things at the same time. The third run, the clean rerun, changed only whether web search was allowed. The runs did not all use the same amount of background text, so compare the two setups inside one run, not across runs.
 
 I designed the test, and the section "How it was built" says who did what.
 
