@@ -11,7 +11,7 @@ The repository embeds that prompt verbatim in `runner/bench_workflow.js` from `d
 
 You need Python 3.8+ because the scoring tools use the standard library only.
 You need [Claude Code](https://claude.com/claude-code) with its Workflow tool, a task runner, to run the benchmark.
-The chart scripts need `matplotlib` and `numpy`.
+The chart script needs `matplotlib` and `numpy`.
 
 ### 1. Check the included results
 
@@ -43,8 +43,6 @@ Keep Arm B unchanged so Arm B stays the control (the comparison setup).
 
 ```bash
 pip install matplotlib numpy
-python runner/omniscience_compare.py
-python runner/render_chart.py
 python runner/render_clean_chart.py   # the clean rerun chart shown in the README
 ```
 

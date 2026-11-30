@@ -136,7 +136,7 @@ python runner/check_fidelity.py   # confirms no question or answer was altered
 | `runner/check_fidelity.py` | Confirms each graded row matches the frozen question and answer |
 | `runner/salvage_journal.py` | Recovers finished work after a crash |
 | `runner/render_clean_chart.py` | Draws the clean rerun chart above |
-| `runner/omniscience_compare.py`, `runner/render_chart.py` | Build the first run's chart, `runs/charts/simpleqa_b_vs_c.png` |
+| `runner/omniscience_compare.py` | Lists the first run's scores beside published SimpleQA scores for other models |
 | `data/` | The public question sets and the frozen samples (see `THIRD-PARTY-NOTICES.md`) |
 | `runner/agents/bench-closed-book.md` | The no-tools setup used for the rerun with lookups blocked |
 | `runs/` | The graded answers and the scorecard from the first 100-question run |
