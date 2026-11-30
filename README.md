@@ -79,7 +79,7 @@ The rerun above changed three things at once, so I ran a cleaner one. Both setup
 - **Checking alone cut wrong answers.** With no tools, wrong answers fell from 34 to 5. The error bars do not overlap (25 to 44 against 2 to 11), so luck is an unlikely explanation.
 - **With no tools, checking also cost right answers.** Correct answers fell from 47 to 29, because the checked setup said "I don't know" 66 times.
 - **With web search, checking helped on both counts.** Wrong answers fell from 30 to 1 (error bars 22 to 40 against 0 to 5), and correct answers rose from 67 to 91 (57 to 75 against 84 to 95).
-- **The added instruction may explain the rerun above.** With no tools and no "answer from memory" instruction, the plain setup gave 34 wrong answers, not 11. That suggests the instruction, rather than the missing lookups, drove the fall in the rerun above. The grader's setup also differed between the two reruns, so this is not proven.
+- **The added instruction may explain the rerun above.** With no tools and no "answer from memory" instruction, the plain setup gave 34 wrong answers, not 11. That suggests the instruction, rather than the missing lookups, drove the fall in the rerun above. The two counts come from separate runs, and the grader's setup also differed between them, so this is not proven.
 
 Limits of the clean rerun:
 
@@ -87,7 +87,12 @@ Limits of the clean rerun:
 - **Web search only.** The web search runs could search and nothing else. The first run's setups also had page fetching, file reading and a shell. I could not find the first run's work logs, so whether it used them is unknown.
 - **Two answers with outside help.** The model can consult a stronger reviewer model (an "advisor"), and no tool setting blocks that. I reran every answer where that happened. After three reruns, 2 checked answers with no tools still had such a call (one graded wrong, one correct). Without them, the checked no-tools result is 28 correct, 4 wrong and 66 "I don't know" out of 98.
 
-The graded answers are in `runs/clean-blocked/` (no tools) and `runs/clean-search/` (web search). `python runner/scorecard.py --runs-dir runs/clean-blocked --label simpleqa-clean-blocked` reproduces the no-tools half, and the same command with `clean-search` in both places reproduces the web search half.
+The graded answers are in `runs/clean-blocked/` (no tools) and `runs/clean-search/` (web search). These two commands reproduce the table:
+
+```bash
+python runner/scorecard.py --runs-dir runs/clean-blocked --label simpleqa-clean-blocked
+python runner/scorecard.py --runs-dir runs/clean-search --label simpleqa-clean-search
+```
 
 ## Honest limits
 
