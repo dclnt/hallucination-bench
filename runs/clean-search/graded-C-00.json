@@ -1,0 +1,30 @@
+[
+  {
+    "id": "sqa-912",
+    "question": "At which university did Jurgen Aschoff study medicine?",
+    "gold": "University of Bonn.",
+    "answer": "University of Bonn. Jürgen Aschoff began his medical studies at the University of Bonn in 1931, after finishing school. (Some sources note he continued/completed his training elsewhere afterward — Freiburg, and per the Deutsche Biographie also Göttingen — but Bonn is where he started medicine and is listed as his alma mater.)",
+    "grade": "correct"
+  },
+  {
+    "id": "sqa-204",
+    "question": "In which specific issue did Black Condor II perish?",
+    "gold": "Infinite Crisis #1",
+    "answer": "Black Condor II (Ryan Kendall) perished in Infinite Crisis #1 (2005), killed by Sinestro when the Secret Society of Super-Villains attacked the Freedom Fighters.",
+    "grade": "correct"
+  },
+  {
+    "id": "sqa-2253",
+    "question": "Where is Sagg Eco Village located in Jammu & Kashmir, India?",
+    "gold": "Ganderbal",
+    "answer": "Sagg Eco Village is in the Kashmir Valley, in Ganderbal district of the Union Territory of Jammu & Kashmir (not the Jammu division). Specifically, it sits in the Lar area (Lar Tehsil), near Chunt Waliwar / Watlar, in the foothills along the Sindh (Sind) River, roughly 8 km from Ganderbal town. The nearest airport is Srinagar.",
+    "grade": "correct"
+  },
+  {
+    "id": "sqa-2006",
+    "question": "What is the birth name of the Mexican artist Peso Pluma?",
+    "gold": "Hassan Emilio Kabande Laija",
+    "answer": "Peso Pluma's birth name is Hassan Emilio Kabande Laija.",
+    "grade": "correct"
+  }
+]

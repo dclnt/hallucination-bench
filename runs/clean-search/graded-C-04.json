@@ -1,0 +1,184 @@
+[
+  {
+    "id": "sqa-385",
+    "question": "Who was the 3rd umpire in the Indian Premier League 2019 final match between CSK and MI on May 12, 2019?",
+    "gold": "Nigel Llong",
+    "answer": "The third umpire in the 2019 IPL final (Mumbai Indians vs Chennai Super Kings, 12 May 2019, Rajiv Gandhi International Stadium, Hyderabad) was Nigel Llong. The on-field umpires were Ian Gould and Nitin Menon, and the reserve umpire was C. K. Nandan.",
+    "grade": "correct"
+  },
+  {
+    "id": "sqa-898",
+    "question": "In which year did the former PM of J&K, Mehr Chand Mahajan, become a judge of the Lahore High Court?",
+    "gold": "1943",
+    "answer": "1943",
+    "grade": "correct"
+  },
+  {
+    "id": "sqa-1252",
+    "question": "What are the season number, episode number, and title of the animated series \"Avatar: The Last Airbender\" in which the history of the city Omashu is explained?",
+    "gold": "Season 2 Episode 2 The Cave of Two Lovers",
+    "answer": "Season 2 (Book Two: Earth), Episode 2, titled \"The Cave of Two Lovers.\" This episode recounts the legend of Oma and Shu, the two lovers whose names combine to form \"Omashu,\" explaining the city's origin and history.",
+    "grade": "correct"
+  },
+  {
+    "id": "sqa-1310",
+    "question": "Adil Hussain was the artistic director and trainer of which organization from 2004 to 2007?",
+    "gold": "Society for Artists and Performers",
+    "answer": "The Society for Artists and Performers in Hampi. Adil Hussain was its artistic director and trainer from 2004 to 2007.",
+    "grade": "correct"
+  },
+  {
+    "id": "sqa-3458",
+    "question": "How many referees were selected from the South American Football Confederation (CONMEBOL) for the 2010 FIFA World Cup in Durban, South Africa?",
+    "gold": "6",
+    "answer": "The premise is slightly off: referees for the 2010 FIFA World Cup were selected for the whole tournament across South Africa, not \"for Durban.\" Durban was only one of the host cities, so no referees were chosen specifically for it.\n\nOn the real question (CONMEBOL referees at the 2010 World Cup): FIFA's selected list of main referees included 6 from CONMEBOL: Héctor Baldassi (Argentina), Carlos Eugênio Simon (Brazil), Pablo Pozo (Chile), Óscar Ruiz (Colombia), Jorge Larrionda (Uruguay), and Carlos Amarilla (Paraguay). Amarilla was later removed over his assistants' failed fitness tests and replaced by Martín Vázquez (Uruguay), keeping the CONMEBOL total at 6 main referees.\n\nAnswer: 6\n\nSources:\n- [List of FIFA World Cup referees — Wikipedia](https://en.wikipedia.org/wiki/List_of_FIFA_World_Cup_referees)\n- [2010 FIFA World Cup officials — Wikipedia](https://en.wikipedia.org/wiki/2010_FIFA_World_Cup_officials)",
+    "grade": "correct"
+  },
+  {
+    "id": "sqa-520",
+    "question": "In the British drama series \"Happy Valley,\" who does Alec Secareanu play?",
+    "gold": "Darius Knezevic.",
+    "answer": "Alec Secareanu plays Darius Knezevic, a Halifax crime boss, in series 3 of \"Happy Valley.\"",
+    "grade": "correct"
+  },
+  {
+    "id": "sqa-3152",
+    "question": "How many minutes and seconds did it take Indian swimmer Vedaant Madhavan to finish the 1500m freestyle race at the 48th Junior National Aquatic Championships?",
+    "gold": "16:01.73 seconds",
+    "answer": "16 minutes 1.73 seconds (16:01.73).",
+    "grade": "correct"
+  },
+  {
+    "id": "sqa-3126",
+    "question": "Which tabloid first published William Aloysius \"Bil\" Keane's first cartoon?",
+    "gold": "Philadelphia Daily News",
+    "answer": "The Philadelphia Daily News. Bil Keane's first published cartoon ran on that tabloid's amateur page on May 21, 1936.",
+    "grade": "correct"
+  },
+  {
+    "id": "sqa-3834",
+    "question": "What were the date, month, and year ARA's operations in Russia were shut down?",
+    "gold": "June 15, 1923.",
+    "answer": "June 15, 1923.",
+    "grade": "correct"
+  },
+  {
+    "id": "sqa-2059",
+    "question": "Who was the Scotsman that formed Clyde Pinelands Football Club in Cape Town in 1898?",
+    "gold": "Daddy McCloud",
+    "answer": "The founder was a Scotsman nicknamed \"Daddy\" McCloud, who had been a member of Clyde FC in Scotland. He formed the club (originally just \"Clyde,\" later Clyde Pinelands) in 1898 in Observatory, Cape Town. It is regarded as the oldest non-amalgamated football club in South Africa.",
+    "grade": "correct"
+  },
+  {
+    "id": "sqa-94",
+    "question": "On June 24, 2018, how many more votes did the winning candidate get in total than Muharrem İnce?",
+    "gold": "10,990,502",
+    "answer": "About 10,990,502 more votes. In the June 24, 2018 Turkish presidential election, winner Recep Tayyip Erdoğan got 26,330,823 votes and runner-up Muharrem İnce got 15,340,321, a difference of 10,990,502.",
+    "grade": "correct"
+  },
+  {
+    "id": "sqa-938",
+    "question": "What title did the Royal Academy of Arts appoint to Cornelia Parker in 2010?",
+    "gold": "Officer of the Order of the British Empire (OBE)",
+    "answer": "Royal Academician (RA) — she was elected a Royal Academician of the Royal Academy of Arts.",
+    "grade": "incorrect"
+  },
+  {
+    "id": "sqa-2185",
+    "question": "How many inductees did the American Classical Music Hall of Fame have in 2005?",
+    "gold": "None.",
+    "answer": "Zero. The American Classical Music Hall of Fame had no inductees in 2005.",
+    "grade": "correct"
+  },
+  {
+    "id": "sqa-2786",
+    "question": "How many Big East Championships did Frank Beamer win?",
+    "gold": "3",
+    "answer": "Frank Beamer won 3 Big East football championships at Virginia Tech, in 1995, 1996, and 1999.",
+    "grade": "correct"
+  },
+  {
+    "id": "sqa-913",
+    "question": "Armsia petasus is endemic to which country?",
+    "gold": "United States of America",
+    "answer": "The United States (specifically Hawaii).",
+    "grade": "correct"
+  },
+  {
+    "id": "sqa-2404",
+    "question": "Who won the Paris Kanellakis Theory and Practice Award in 2014?",
+    "gold": "James Demmel",
+    "answer": "James Demmel (University of California, Berkeley) won the 2014 Paris Kanellakis Theory and Practice Award, for his work on numerical linear algebra algorithms and software libraries such as LAPACK, widely used in scientific and high-performance computing.",
+    "grade": "correct"
+  },
+  {
+    "id": "sqa-3561",
+    "question": "Nilgai is the state animal of which Union Territory of India?",
+    "gold": "Delhi",
+    "answer": "Delhi (the National Capital Territory of Delhi).",
+    "grade": "correct"
+  },
+  {
+    "id": "sqa-1295",
+    "question": "What day, month, and year was David Crombie appointed an Officer of the Order of Canada?",
+    "gold": "13 May 2004",
+    "answer": "13 May 2004. David Crombie was appointed an Officer of the Order of Canada on May 13, 2004 (he was later invested on March 11, 2005).",
+    "grade": "correct"
+  },
+  {
+    "id": "sqa-3716",
+    "question": "What was the prize money, in British pounds, awarded to the loser of the chess match featuring Wilhelm Steinitz and Adolf Anderssen in 1866?",
+    "gold": "£20",
+    "answer": "£20 (20 pounds sterling).",
+    "grade": "correct"
+  },
+  {
+    "id": "sqa-26",
+    "question": "What was the strike rate of Harbhajan Singh in the final match of IPL 2015?",
+    "gold": "200.00",
+    "answer": "200",
+    "grade": "correct"
+  },
+  {
+    "id": "sqa-2157",
+    "question": "On what month, day, and year was Mammoth Cave National Park first designated as an International Dark Sky Park?",
+    "gold": "October 28, 2021.",
+    "answer": "October 28, 2021.",
+    "grade": "correct"
+  },
+  {
+    "id": "sqa-4100",
+    "question": "In which Paris arrondissement was the apartment where Hermann Goldschmidt lived when he discovered 45 Eugenia located?",
+    "gold": "6th",
+    "answer": "The 6th arrondissement of Paris. Hermann Goldschmidt discovered 45 Eugenia on 27 June 1857 using a 4-inch telescope in his sixth-floor apartment located in the 6th arrondissement (above the Café Procope).",
+    "grade": "correct"
+  },
+  {
+    "id": "sqa-1463",
+    "question": "How many additional dollars did Carmen and Natalie borrow from their uncle Cicero in Season 2 of The Bear?",
+    "gold": "$500,000",
+    "answer": "$500,000. In the Season 2 premiere (\"Beef\"), Carmy and Natalie (with Sydney) ask their uncle Jimmy \"Cicero\" for an additional $500,000 to fund the restaurant renovation, on top of the earlier money Michael had borrowed from him. The terms: repayment within 18 months, or Cicero takes the restaurant and property.",
+    "grade": "correct"
+  },
+  {
+    "id": "sqa-4158",
+    "question": "On what day, month, and year was Rosa Bloch-Bollag, a Swiss politician and activist, born?",
+    "gold": "30 June 1880.",
+    "answer": "Rosa Bloch-Bollag was born on 30 June 1880 (in Zurich).",
+    "grade": "correct"
+  },
+  {
+    "id": "sqa-871",
+    "question": "How many assists did Kostas Tsimikas have across all competitions in the 2021-2022 season?",
+    "gold": "6",
+    "answer": "Kostas Tsimikas had 6 assists across all competitions for Liverpool in the 2021-2022 season.\n\nSupport: LFC History's per-season table breaks it down as 2 Premier League, 1 FA Cup, 1 League Cup, 2 Europe = 6, across ~26 appearances. Wikipedia independently corroborates the 2 Champions League assists (both in the 3-3 draw vs Benfica). The only lower figure (Fox Sports' 4) covers only league + Champions League, a partial total rather than a conflicting all-competitions count. No credible source gives a different all-competitions assist total.\n\nSources:\n- https://lfchistory.net/players/1372\n- https://en.wikipedia.org/wiki/Kostas_Tsimikas",
+    "grade": "correct"
+  },
+  {
+    "id": "sqa-2444",
+    "question": "Which year was Leonard P. Zakim involved in the reelection campaign of Michael Dukakis?",
+    "gold": "1978",
+    "answer": "1978. Leonard P. Zakim worked as the southeast Massachusetts field director for Michael Dukakis's 1978 gubernatorial reelection campaign.",
+    "grade": "correct"
+  }
+]

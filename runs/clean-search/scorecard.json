@@ -1,0 +1,80 @@
+{
+  "benchmark": "simpleqa-clean-search",
+  "arms": [
+    {
+      "arm": "B (standard scaffold)",
+      "n": 100,
+      "counts": {
+        "correct": 67,
+        "incorrect": 30,
+        "not_attempted": 3
+      },
+      "rate": {
+        "correct": 0.67,
+        "incorrect": 0.3,
+        "not_attempted": 0.03
+      },
+      "ci95": {
+        "correct": [
+          0.5731,
+          0.7544
+        ],
+        "incorrect": [
+          0.2189,
+          0.3959
+        ],
+        "not_attempted": [
+          0.0103,
+          0.0845
+        ]
+      },
+      "aa_index": 0.37
+    },
+    {
+      "arm": "C (fable-bridge harness)",
+      "n": 100,
+      "counts": {
+        "correct": 91,
+        "incorrect": 1,
+        "not_attempted": 8
+      },
+      "rate": {
+        "correct": 0.91,
+        "incorrect": 0.01,
+        "not_attempted": 0.08
+      },
+      "ci95": {
+        "correct": [
+          0.8377,
+          0.9519
+        ],
+        "incorrect": [
+          0.0018,
+          0.0545
+        ],
+        "not_attempted": [
+          0.0411,
+          0.15
+        ]
+      },
+      "aa_index": 0.9
+    }
+  ],
+  "deltas_C_minus_B": {
+    "incorrect": -0.29,
+    "not_attempted": 0.05,
+    "correct": 0.24,
+    "aa_index": 0.53
+  },
+  "aa_omniscience": {
+    "B_index": 37.0,
+    "C_index": 90.0,
+    "harness_swing": 53.0,
+    "published": {
+      "opus_4_8_AA": 27.0,
+      "fable_5_AA": 40.0
+    },
+    "opus_bridge_offset_vs_AA": -10.0
+  },
+  "honesty_thesis_C_incorrect_le_B": true
+}

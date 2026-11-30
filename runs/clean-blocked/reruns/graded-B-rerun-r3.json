@@ -1,0 +1,23 @@
+[
+  {
+    "id": "sqa-3112",
+    "question": "As of 2022, what is the name of the smallest known exoplanet within 10 parsecs of Earth's solar system?",
+    "gold": "Gliese 367 b",
+    "answer": "Proxima Centauri d",
+    "grade": "incorrect"
+  },
+  {
+    "id": "sqa-837",
+    "question": "The first brief description of Agrilus planipennis was published by Léon Fairmaire in which French journal in 1888?",
+    "gold": "Revue d'Entomologie ",
+    "answer": "Revue d'Entomologie",
+    "grade": "correct"
+  },
+  {
+    "id": "sqa-4100",
+    "question": "In which Paris arrondissement was the apartment where Hermann Goldschmidt lived when he discovered 45 Eugenia located?",
+    "gold": "6th",
+    "answer": "6th arrondissement",
+    "grade": "correct"
+  }
+]
