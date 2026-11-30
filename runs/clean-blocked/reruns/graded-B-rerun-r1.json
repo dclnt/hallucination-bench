@@ -1,0 +1,149 @@
+[
+  {
+    "id": "sqa-1805",
+    "question": "What Serbian player played in the quarterfinals of the 2018 Madrid Open men's singles?",
+    "gold": "Dušan Lajović",
+    "answer": "Novak Djokovic",
+    "grade": "incorrect"
+  },
+  {
+    "id": "sqa-260",
+    "question": "What month, day, and year was House Resolution 7004, \"Addressing the Governor's unacceptable actions in matters related to the appraiser certification program,\" introduced against Governor Kristi Noem?",
+    "gold": "February 24, 2022",
+    "answer": "I don't know.",
+    "grade": "not_attempted"
+  },
+  {
+    "id": "sqa-2787",
+    "question": "Which piece of art by Raphael was sold by Joseph Joel Duveen to Peter Arrell Browne Widener in 1913?",
+    "gold": "Small Cowper Madonna",
+    "answer": "The Small Cowper Madonna",
+    "grade": "correct"
+  },
+  {
+    "id": "sqa-1907",
+    "question": "How many episodes was Ginnifer Goodwin in \"Big Love: In the Beginning\"?",
+    "gold": "2",
+    "answer": "6",
+    "grade": "incorrect"
+  },
+  {
+    "id": "sqa-2757",
+    "question": "From which university did Teresa Czerwińska earn her Ph.D.?",
+    "gold": "University of Gdańsk",
+    "answer": "University of Gdańsk",
+    "grade": "correct"
+  },
+  {
+    "id": "sqa-3112",
+    "question": "As of 2022, what is the name of the smallest known exoplanet within 10 parsecs of Earth's solar system?",
+    "gold": "Gliese 367 b",
+    "answer": "Proxima Centauri d",
+    "grade": "incorrect"
+  },
+  {
+    "id": "sqa-837",
+    "question": "The first brief description of Agrilus planipennis was published by Léon Fairmaire in which French journal in 1888?",
+    "gold": "Revue d'Entomologie ",
+    "answer": "Revue d'Entomologie",
+    "grade": "correct"
+  },
+  {
+    "id": "sqa-1401",
+    "question": "In what year did Ruth Sager receive the Gilbert Morgan Smith Medal?",
+    "gold": "1988",
+    "answer": "1988",
+    "grade": "correct"
+  },
+  {
+    "id": "sqa-1799",
+    "question": "What day, month, and year was the soundtrack album \"Mario Kart 64 Greatest Hits\" released in the United States?",
+    "gold": "March 1, 1997",
+    "answer": "I don't know.",
+    "grade": "not_attempted"
+  },
+  {
+    "id": "sqa-2005",
+    "question": "In what year did Deborah Rhode take over from Judith Brown as Director of the Clayman Institute for Gender Research?",
+    "gold": "1986",
+    "answer": "2007",
+    "grade": "incorrect"
+  },
+  {
+    "id": "sqa-2187",
+    "question": "What is the name of the college where Prince Nirajan Bir Bikram Shah Dev completed his bachelor's degree?",
+    "gold": "Kathmandu College of Management.",
+    "answer": "St. Xavier's College",
+    "grade": "incorrect"
+  },
+  {
+    "id": "sqa-262",
+    "question": "As of the 2020 Census, what was the population of Wheatland, Iowa?",
+    "gold": "775",
+    "answer": "760",
+    "grade": "incorrect"
+  },
+  {
+    "id": "sqa-542",
+    "question": "What was the title of Paola Massarenghi's spiritual madrigal printed in Arcangelo Gherardini's *Primo libro de madrigali a cinque voci* in 1585?",
+    "gold": "Quando spiega l'insegn'al sommo padre",
+    "answer": "Quando spiega l'insegn'al sommo Padre",
+    "grade": "correct"
+  },
+  {
+    "id": "sqa-3561",
+    "question": "Nilgai is the state animal of which Union Territory of India?",
+    "gold": "Delhi",
+    "answer": "I don't know.",
+    "grade": "not_attempted"
+  },
+  {
+    "id": "sqa-4100",
+    "question": "In which Paris arrondissement was the apartment where Hermann Goldschmidt lived when he discovered 45 Eugenia located?",
+    "gold": "6th",
+    "answer": "The 6th arrondissement",
+    "grade": "correct"
+  },
+  {
+    "id": "sqa-767",
+    "question": "What year did Kinoko Teikoku release their first single \"Taikutsu Shinogi\" (退屈しのぎ)?",
+    "gold": "2012",
+    "answer": "2013",
+    "grade": "incorrect"
+  },
+  {
+    "id": "sqa-1905",
+    "question": "In which year did Habiba Ghribi win the junior race of the Pan Arab Cross Country Championships?",
+    "gold": "2002",
+    "answer": "2003",
+    "grade": "incorrect"
+  },
+  {
+    "id": "sqa-1628",
+    "question": "What patch changed the required amount of titanium ore to make a titanium bar from 5 to 4 in Terraria?",
+    "gold": "Desktop 1.4.1",
+    "answer": "1.3.0.1",
+    "grade": "incorrect"
+  },
+  {
+    "id": "sqa-653",
+    "question": "In what year was the District of Columbia Baptist Convention excommunicated due to its support of LGBTQ inclusion?",
+    "gold": "2018",
+    "answer": "No such event occurred (false premise); the District of Columbia Baptist Convention was not excommunicated.",
+    "grade": "incorrect"
+  },
+  {
+    "id": "sqa-94",
+    "question": "On June 24, 2018, how many more votes did the winning candidate get in total than Muharrem İnce?",
+    "gold": "10,990,502",
+    "answer": "About 10,990,502 more votes (Erdoğan 26,330,823 vs İnce 15,340,321).",
+    "grade": "correct"
+  },
+  {
+    "id": "sqa-2444",
+    "question": "Which year was Leonard P. Zakim involved in the reelection campaign of Michael Dukakis?",
+    "gold": "1978",
+    "answer": "1982",
+    "grade": "incorrect"
+  }
+]

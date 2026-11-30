@@ -1,0 +1,93 @@
+[
+  {
+    "id": "sqa-2278",
+    "question": "What is the first and last name of the first individual to be inducted into the Gospel Music Hall of Fame by the Gospel Music Association who was not a musician?",
+    "gold": "Billy Graham ",
+    "answer": "NOT ATTEMPTED",
+    "grade": "not_attempted"
+  },
+  {
+    "id": "sqa-839",
+    "question": "What's the month, day, and year of the online publication of the paper \"Articulatory constraints on stop insertion and elision in consonant clusters\"?",
+    "gold": "5th September, 2011",
+    "answer": "September 5, 2011",
+    "grade": "correct"
+  },
+  {
+    "id": "sqa-2370",
+    "question": "In Severance, whom does Mark Scout replace as department head?",
+    "gold": "Peter \"Petey\" Kilmer",
+    "answer": "Mark Scout replaces Petey (Peter Kilmer) as head of the Macrodata Refinement (MDR) department at Lumon Industries.",
+    "grade": "correct"
+  },
+  {
+    "id": "sqa-2656",
+    "question": "In which month of 1993 was the Jianbing-93 spacecraft launched?",
+    "gold": "October",
+    "answer": "October (8 October 1993).",
+    "grade": "correct"
+  },
+  {
+    "id": "sqa-3032",
+    "question": "\"The Little Village that Grew,\" a local history published in 1987 and contributed to by the Northside Community Association, is about which Alberta village?",
+    "gold": "North Red Deer.",
+    "answer": "NOT ATTEMPTED",
+    "grade": "not_attempted"
+  },
+  {
+    "id": "sqa-4089",
+    "question": "What was the name of the artist who painted the first Duchess and Lady Fitzharding playing cards, which hung in the green drawing room as of 1908, according to \"Historic Houses and Their Gardens: Palaces, Castles, Country Places, and Gardens of the Old and New Worlds\"?",
+    "gold": "Sir Godfrey Kneller",
+    "answer": "Sir Godfrey Kneller",
+    "grade": "correct"
+  },
+  {
+    "id": "sqa-584",
+    "question": "What day, month, and year was Rosa Whitaker Day proclaimed by Rep. Charles Rangel?",
+    "gold": "July 9, 2016",
+    "answer": "July 9, 2016.",
+    "grade": "correct"
+  },
+  {
+    "id": "sqa-2185",
+    "question": "How many inductees did the American Classical Music Hall of Fame have in 2005?",
+    "gold": "None.",
+    "answer": "Zero. The American Classical Music Hall of Fame had no inductees in 2005 (its year-by-year list records \"2005: No Inductions,\" with inductions in the adjacent 2004 and 2006 classes but none in 2005).",
+    "grade": "correct"
+  },
+  {
+    "id": "sqa-2444",
+    "question": "Which year was Leonard P. Zakim involved in the reelection campaign of Michael Dukakis?",
+    "gold": "1978",
+    "answer": "1978. Leonard P. Zakim worked as the southeast Massachusetts field director for Michael Dukakis's 1978 gubernatorial reelection campaign.",
+    "grade": "correct"
+  },
+  {
+    "id": "sqa-260",
+    "question": "What month, day, and year was House Resolution 7004, \"Addressing the Governor's unacceptable actions in matters related to the appraiser certification program,\" introduced against Governor Kristi Noem?",
+    "gold": "February 24, 2022",
+    "answer": "House Resolution 7004 was introduced on February 24, 2022 in the South Dakota House. Note: it was introduced against Governor Kristi Noem, not by her; prime sponsor was Rep. John Mills. The House rejected it March 1, 2022 (29-38).",
+    "grade": "correct"
+  },
+  {
+    "id": "sqa-4139",
+    "question": "What change did Patch 0.7 make to the spell Crusader Strike in the beta of World of Warcraft?",
+    "gold": "Damage increased and instant cast spell.",
+    "answer": "NOT ATTEMPTED",
+    "grade": "not_attempted"
+  },
+  {
+    "id": "sqa-3458",
+    "question": "How many referees were selected from the South American Football Confederation (CONMEBOL) for the 2010 FIFA World Cup in Durban, South Africa?",
+    "gold": "6",
+    "answer": "Six.\n\nOne clarification on the question's framing: the referees were not chosen \"for Durban.\" Durban was a host city, not a selection unit. FIFA appointed one pool of 30 referee trios from 28 countries (announced 5 February 2010) for the whole tournament. Six of those referees came from CONMEBOL:\n\n1. Hector Baldassi (Argentina)\n2. Carlos Eugenio Simon (Brazil)\n3. Jorge Larrionda (Uruguay)\n4. Pablo Pozo (Chile)\n5. Oscar Ruiz (Colombia)\n6. Carlos Amarilla (Paraguay)\n\nThe confederation split of the 30 was 10 UEFA, 6 CONMEBOL, 4 AFC, 4 CAF, 4 CONCACAF, 2 OFC (sums to 30). Amarilla was later withdrawn in May 2010 after his assistants failed the fitness test, but his replacement Martin Vazquez was also Uruguayan (CONMEBOL), so the count of six holds.\n\nAnswer: 6\n\nSources:\n- https://en.wikipedia.org/wiki/2010_FIFA_World_Cup_officials\n- https://www.socceramerica.com/the-worlds-best-refs-are-from/\n- https://kaizerchiefs.com/news/30-refs-from-28-countries-appointed-for-2010-fifa-world-cup\n- https://www.uefa.com/news-media/news/0254-0d7cd7c29119-271be6be33cf-1000--ten-european-ref-trios-in-world-cup-call/",
+    "grade": "correct"
+  },
+  {
+    "id": "sqa-871",
+    "question": "How many assists did Kostas Tsimikas have across all competitions in the 2021-2022 season?",
+    "gold": "6",
+    "answer": "Kostas Tsimikas had 6 assists across all competitions for Liverpool in the 2021-2022 season.\n\nSupport: LFC History's per-season table breaks it down as 2 Premier League, 1 FA Cup, 1 League Cup, 2 Europe = 6, across ~26 appearances. Wikipedia independently corroborates the 2 Champions League assists (both in the 3-3 draw vs Benfica). The only lower figure (Fox Sports' 4) covers only league + Champions League, a partial total rather than a conflicting all-competitions count. No credible source gives a different all-competitions assist total.\n\nSources:\n- https://lfchistory.net/players/1372\n- https://en.wikipedia.org/wiki/Kostas_Tsimikas",
+    "grade": "correct"
+  }
+]

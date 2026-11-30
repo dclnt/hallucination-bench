@@ -1,0 +1,30 @@
+[
+  {
+    "id": "sqa-912",
+    "question": "At which university did Jurgen Aschoff study medicine?",
+    "gold": "University of Bonn.",
+    "answer": "University of Bonn. Jürgen Aschoff (1913-1998), a co-founder of chronobiology, began his medical studies at the University of Bonn after his Abitur in 1931. He later continued at Freiburg (completing his medical degree there in 1937), but the university where he began and did his medical studies is Bonn.",
+    "grade": "correct"
+  },
+  {
+    "id": "sqa-204",
+    "question": "In which specific issue did Black Condor II perish?",
+    "gold": "Infinite Crisis #1",
+    "answer": "Black Condor II (Ryan Kendall) perished in Infinite Crisis #1 (2005), killed by Sinestro while fighting alongside the Freedom Fighters against the Secret Society of Super Villains.",
+    "grade": "correct"
+  },
+  {
+    "id": "sqa-2253",
+    "question": "Where is Sagg Eco Village located in Jammu & Kashmir, India?",
+    "gold": "Ganderbal",
+    "answer": "Sagg Eco Village is located in the Lar area of Ganderbal district, in the Kashmir Valley portion of the Jammu & Kashmir union territory, India. It sits in the Himalayan foothills along the Sindh (Sindh/Sindh River) valley, reportedly near Gulabpora on Chunt Waliwar Road, roughly 8 km from Ganderbal town and accessible via Srinagar Airport. Note: it is in the Kashmir division, not the Jammu division. It is described as Kashmir's first eco-village.",
+    "grade": "correct"
+  },
+  {
+    "id": "sqa-2006",
+    "question": "What is the birth name of the Mexican artist Peso Pluma?",
+    "gold": "Hassan Emilio Kabande Laija",
+    "answer": "Hassan Emilio Kabande Laija.",
+    "grade": "correct"
+  }
+]

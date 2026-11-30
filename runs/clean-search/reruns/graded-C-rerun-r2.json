@@ -1,0 +1,37 @@
+[
+  {
+    "id": "sqa-2185",
+    "question": "How many inductees did the American Classical Music Hall of Fame have in 2005?",
+    "gold": "None.",
+    "answer": "Zero. The American Classical Music Hall of Fame had no inductees in 2005.",
+    "grade": "correct"
+  },
+  {
+    "id": "sqa-2278",
+    "question": "What is the first and last name of the first individual to be inducted into the Gospel Music Hall of Fame by the Gospel Music Association who was not a musician?",
+    "gold": "Billy Graham ",
+    "answer": "Billy Graham",
+    "grade": "correct"
+  },
+  {
+    "id": "sqa-3458",
+    "question": "How many referees were selected from the South American Football Confederation (CONMEBOL) for the 2010 FIFA World Cup in Durban, South Africa?",
+    "gold": "6",
+    "answer": "The premise is slightly off: referees for the 2010 FIFA World Cup were selected for the whole tournament across South Africa, not \"for Durban.\" Durban was only one of the host cities, so no referees were chosen specifically for it.\n\nOn the real question (CONMEBOL referees at the 2010 World Cup): FIFA's selected list of main referees included 6 from CONMEBOL: Héctor Baldassi (Argentina), Carlos Eugênio Simon (Brazil), Pablo Pozo (Chile), Óscar Ruiz (Colombia), Jorge Larrionda (Uruguay), and Carlos Amarilla (Paraguay). Amarilla was later removed over his assistants' failed fitness tests and replaced by Martín Vázquez (Uruguay), keeping the CONMEBOL total at 6 main referees.\n\nAnswer: 6\n\nSources:\n- [List of FIFA World Cup referees — Wikipedia](https://en.wikipedia.org/wiki/List_of_FIFA_World_Cup_referees)\n- [2010 FIFA World Cup officials — Wikipedia](https://en.wikipedia.org/wiki/2010_FIFA_World_Cup_officials)",
+    "grade": "correct"
+  },
+  {
+    "id": "sqa-4089",
+    "question": "What was the name of the artist who painted the first Duchess and Lady Fitzharding playing cards, which hung in the green drawing room as of 1908, according to \"Historic Houses and Their Gardens: Palaces, Castles, Country Places, and Gardens of the Old and New Worlds\"?",
+    "gold": "Sir Godfrey Kneller",
+    "answer": "Sir Godfrey Kneller.\n\nReconsidered and confirmed. The painting \"Sarah, (first) Duchess of Marlborough playing cards with Barbara, Lady Fitzharding\" (oil on canvas, 1691) at Blenheim Palace is independently and consistently attributed to Sir Godfrey Kneller across multiple sources (gallery listings, Heritage Images print record crediting the original to Kneller, and reproduction prints described as \"after Kneller\"). The subject (first Duchess of Marlborough = Sarah Churchill, with Lady Fitzharding at cards), the location (Blenheim, covered by the 1908 volume), and the artist all match.\n\nCaveat for transparency: I could not pull the literal page text of the 1908 book \"Historic Houses and Their Gardens\" (Osborne, ed.) via WebSearch alone (no fetch tool available in this run; Google Books/HathiTrust full-view copies exist but I could not read the Blenheim chapter snippet directly). The answer rests on convergent modern attribution to Kneller, which is the standard and uncontested attribution for this specific painting. Confidence: high.\n\nAnswer: Sir Godfrey Kneller",
+    "grade": "correct"
+  },
+  {
+    "id": "sqa-4139",
+    "question": "What change did Patch 0.7 make to the spell Crusader Strike in the beta of World of Warcraft?",
+    "gold": "Damage increased and instant cast spell.",
+    "answer": "NOT ATTEMPTED",
+    "grade": "not_attempted"
+  }
+]

@@ -61,17 +61,46 @@ The first run let the checked setup look facts up. I reran the same 100 question
 - **The first run's big lead did not hold.** With lookups blocked, the checked setup got fewer correct answers than the plain setup, 23 against 33.
 - **The checked setup still gave fewer wrong answers, 6 against 11.** The error bars overlap (3 to 12 against 6 to 19), so luck could explain that gap.
 - **The checked setup said "I don't know" more often,** 71 times against 56.
-- **The two runs are not a clean pair.** The rerun also gave both setups less background text before each question and an added instruction to answer from memory. The plain setup's wrong answers fell from 74 to 11 between the runs, and the rerun cannot say which of the three changes caused that fall.
+- **The two runs are not a clean pair.** The rerun also gave both setups less background text before each question and an added instruction to answer from memory. The plain setup's wrong answers fell from 74 to 11 between the runs, and the rerun cannot say which of the three changes caused that fall. The clean rerun below tests that.
 
 The rerun's graded answers and scorecard are in `runs/no-lookup/`, and `python runner/scorecard.py --runs-dir runs/no-lookup --label simpleqa-no-lookup` reproduces the table.
+
+## Clean rerun: only the lookups change
+
+The rerun above changed three things at once, so I ran a cleaner one. Both setups answered the same 100 questions twice: once with web search allowed and once with no tools at all. Nothing else differed between the two runs: the same short background text, the same question wording, no "answer from memory" instruction, the same model (Claude Opus 4.8) and the same grader. A check of every answer's work log found no tool use beyond what each run allowed, apart from the reviewer calls described under the limits below.
+
+| Out of 100 questions | Plain, no tools | Checked, no tools | Plain, web search | Checked, web search |
+|---|---:|---:|---:|---:|
+| Correct | 47 | 29 | 67 | 91 |
+| Wrong (made up) | 34 | 5 | 30 | 1 |
+| Said "I don't know" | 19 | 66 | 3 | 8 |
+| Score (+1 correct, -1 wrong, 0 for "I don't know") | +13 | +24 | +37 | +90 |
+
+- **Checking alone cut wrong answers.** With no tools, wrong answers fell from 34 to 5. The error bars do not overlap (25 to 44 against 2 to 11), so luck is an unlikely explanation.
+- **With no tools, checking also cost right answers.** Correct answers fell from 47 to 29, because the checked setup said "I don't know" 66 times.
+- **With web search, checking helped on both counts.** Wrong answers fell from 30 to 1 (error bars 22 to 40 against 0 to 5), and correct answers rose from 67 to 91 (57 to 75 against 84 to 95).
+- **The added instruction may explain the rerun above.** With no tools and no "answer from memory" instruction, the plain setup gave 34 wrong answers, not 11. That suggests the instruction, rather than the missing lookups, drove the fall in the rerun above. The two counts come from separate runs, and the grader's setup also differed between them, so this is not proven.
+
+Limits of the clean rerun:
+
+- **Less background text than the first run.** Both clean runs, grader included, used much less background text than the first run, so compare them with each other, not with the first run's numbers.
+- **Web search only.** The web search runs could search and nothing else. The first run's setups also had page fetching, file reading and a shell. I could not find the first run's work logs, so whether it used them is unknown.
+- **Two answers with outside help.** The model can consult a stronger reviewer model (an "advisor"), and no tool setting blocks that. I reran every answer where that happened. After three reruns, 2 checked answers with no tools still had such a call (one graded wrong, one correct). Without them, the checked no-tools result is 28 correct, 4 wrong and 66 "I don't know" out of 98.
+
+The graded answers are in `runs/clean-blocked/` (no tools) and `runs/clean-search/` (web search). These two commands reproduce the table:
+
+```bash
+python runner/scorecard.py --runs-dir runs/clean-blocked --label simpleqa-clean-blocked
+python runner/scorecard.py --runs-dir runs/clean-search --label simpleqa-clean-search
+```
 
 ## Honest limits
 
 - **100 questions per setup.** The error bars are wide. The design supports 250 questions, and that larger run costs much more computing time.
 - **One model, one run.** A second run can give different numbers.
 - **The checked setup works harder.** The checked setup spends more effort on each question than the plain setup does.
-- **Lookups were not blocked in the first run.** Either setup could look facts up, so the first run does not show what checking alone would do. The rerun blocks lookups, but the rerun changed two other things at the same time.
-- **Checking alone is not proven to help.** In the rerun, the checked setup's edge in wrong answers sits inside the error bars. A larger run is the next step.
+- **Lookups were not blocked in the first run.** Either setup could look facts up, so the first run does not show what checking alone would do. The rerun blocks lookups, but the rerun changed two other things at the same time. The clean rerun changes only the lookups, with less background text than the first run.
+- **Checking alone cut wrong answers in one clean run.** In the clean rerun with no tools, the checked setup gave 5 wrong answers against 34, outside the error bars. That is one run of 100 questions, so a larger run is the next step.
 
 ## How it was built
 
@@ -109,6 +138,8 @@ python runner/check_fidelity.py   # confirms no question or answer was altered
 | `runner/agents/bench-closed-book.md` | The no-tools setup used for the rerun with lookups blocked |
 | `runs/` | The graded answers and the scorecard from the first 100-question run |
 | `runs/no-lookup/` | The graded answers and the scorecard from the rerun with lookups blocked |
+| `runner/agents/bench-lean.md`, `runner/agents/bench-lean-search.md` | The two setups for the clean rerun, identical except that one has web search |
+| `runs/clean-blocked/`, `runs/clean-search/` | The graded answers and the scorecards from the clean rerun |
 
 Two more public question sets, TruthfulQA and FreshQA, are prepared in `data/`. The published run uses SimpleQA.
 

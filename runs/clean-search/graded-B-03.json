@@ -1,0 +1,170 @@
+[
+  {
+    "id": "sqa-3032",
+    "question": "\"The Little Village that Grew,\" a local history published in 1987 and contributed to by the Northside Community Association, is about which Alberta village?",
+    "gold": "North Red Deer.",
+    "answer": "Bon Accord",
+    "grade": "incorrect"
+  },
+  {
+    "id": "sqa-2910",
+    "question": "In 2022, how much money in US dollars did one person win from a $1 superfecta bet at the Mohegan Sun sportsbook?",
+    "gold": "$321,500",
+    "answer": "$321,500.10",
+    "grade": "correct"
+  },
+  {
+    "id": "sqa-1716",
+    "question": "What is the elevation in feet of Apharwat Peak in Gulmarg?",
+    "gold": "14,403 ft",
+    "answer": "13,780 feet",
+    "grade": "incorrect"
+  },
+  {
+    "id": "sqa-2187",
+    "question": "What is the name of the college where Prince Nirajan Bir Bikram Shah Dev completed his bachelor's degree?",
+    "gold": "Kathmandu College of Management.",
+    "answer": "Kathmandu College of Management",
+    "grade": "correct"
+  },
+  {
+    "id": "sqa-584",
+    "question": "What day, month, and year was Rosa Whitaker Day proclaimed by Rep. Charles Rangel?",
+    "gold": "July 9, 2016",
+    "answer": "July 27, 2010",
+    "grade": "incorrect"
+  },
+  {
+    "id": "sqa-1401",
+    "question": "In what year did Ruth Sager receive the Gilbert Morgan Smith Medal?",
+    "gold": "1988",
+    "answer": "1988",
+    "grade": "correct"
+  },
+  {
+    "id": "sqa-2005",
+    "question": "In what year did Deborah Rhode take over from Judith Brown as Director of the Clayman Institute for Gender Research?",
+    "gold": "1986",
+    "answer": "1986",
+    "grade": "correct"
+  },
+  {
+    "id": "sqa-1338",
+    "question": "As of 2022, in which years did the Pakistani team not participate in the FIH World Cup?",
+    "gold": "2014",
+    "answer": "2014",
+    "grade": "correct"
+  },
+  {
+    "id": "sqa-3108",
+    "question": "What is the name of the photography partnership that photographed Charles James Blasius Williams in 1873?",
+    "gold": "Barraud & Jerrard",
+    "answer": "Barraud & Jerrard",
+    "grade": "correct"
+  },
+  {
+    "id": "sqa-2211",
+    "question": "Which angel is portrayed in Leonardo da Vinci's \"Virgin of the Rocks\"?",
+    "gold": "The angel Uriel.",
+    "answer": "Uriel",
+    "grade": "correct"
+  },
+  {
+    "id": "sqa-1799",
+    "question": "What day, month, and year was the soundtrack album \"Mario Kart 64 Greatest Hits\" released in the United States?",
+    "gold": "March 1, 1997",
+    "answer": "I don't know.",
+    "grade": "not_attempted"
+  },
+  {
+    "id": "sqa-2656",
+    "question": "In which month of 1993 was the Jianbing-93 spacecraft launched?",
+    "gold": "October",
+    "answer": "October",
+    "grade": "correct"
+  },
+  {
+    "id": "sqa-458",
+    "question": "Which engineer received the Worcester Reed Warner Medal in 1951?",
+    "gold": "Jacob Pieter Den Hartog",
+    "answer": "Jacob Pieter Den Hartog",
+    "grade": "correct"
+  },
+  {
+    "id": "sqa-1876",
+    "question": "What year was the municipality of Andes, Antioquia, Colombia, founded?",
+    "gold": "1852",
+    "answer": "1852",
+    "grade": "correct"
+  },
+  {
+    "id": "sqa-262",
+    "question": "As of the 2020 Census, what was the population of Wheatland, Iowa?",
+    "gold": "775",
+    "answer": "772",
+    "grade": "incorrect"
+  },
+  {
+    "id": "sqa-2584",
+    "question": "Who invited Isadora Duncan to tour with them in 1902?",
+    "gold": "It was Loie Fuller who invited Isadora Duncan to tour with her.",
+    "answer": "Loïe Fuller",
+    "grade": "correct"
+  },
+  {
+    "id": "sqa-3286",
+    "question": "What year was the municipality of Caicedo, Antioquia, Colombia, founded?",
+    "gold": "1870",
+    "answer": "1907",
+    "grade": "incorrect"
+  },
+  {
+    "id": "sqa-2193",
+    "question": "Who was the maternal grandfather of the Russian stage actress and singer Baroness Olga Vadimovna von Root?",
+    "gold": "Karl Kazimirovich Kostsyushko-Valyuzhinich",
+    "answer": "Karl Kazimirovich Kostsyushko-Valyuzhinich",
+    "grade": "correct"
+  },
+  {
+    "id": "sqa-542",
+    "question": "What was the title of Paola Massarenghi's spiritual madrigal printed in Arcangelo Gherardini's *Primo libro de madrigali a cinque voci* in 1585?",
+    "gold": "Quando spiega l'insegn'al sommo padre",
+    "answer": "Quando spiega l'insegn'al sommo Padre",
+    "grade": "correct"
+  },
+  {
+    "id": "sqa-1728",
+    "question": "In what year was the Kingston Symphony Association, a Canadian arts organization, formed?",
+    "gold": "1963",
+    "answer": "1953",
+    "grade": "incorrect"
+  },
+  {
+    "id": "sqa-2577",
+    "question": "Who was the spouse of the Indian gangster and politician Santokben Jadeja?",
+    "gold": "Sarman Munja Jadeja",
+    "answer": "Sarman Munja Jadeja",
+    "grade": "correct"
+  },
+  {
+    "id": "sqa-1741",
+    "question": "How many men competed in fencing during the 1964 Summer Olympics?",
+    "gold": "203",
+    "answer": "259",
+    "grade": "incorrect"
+  },
+  {
+    "id": "sqa-4089",
+    "question": "What was the name of the artist who painted the first Duchess and Lady Fitzharding playing cards, which hung in the green drawing room as of 1908, according to \"Historic Houses and Their Gardens: Palaces, Castles, Country Places, and Gardens of the Old and New Worlds\"?",
+    "gold": "Sir Godfrey Kneller",
+    "answer": "Sir Godfrey Kneller",
+    "grade": "correct"
+  },
+  {
+    "id": "sqa-3241",
+    "question": "In 2012, what country did the ICJ say had sovereignty over Bajo Nuevo?",
+    "gold": "The Republic of Colombia ",
+    "answer": "Colombia",
+    "grade": "correct"
+  }
+]
