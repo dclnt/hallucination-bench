@@ -45,6 +45,7 @@ Keep Arm B unchanged so Arm B stays the control (the comparison setup).
 pip install matplotlib numpy
 python runner/omniscience_compare.py
 python runner/render_chart.py
+python runner/render_clean_chart.py   # the clean rerun chart shown in the README
 ```
 
 ## What this is good for

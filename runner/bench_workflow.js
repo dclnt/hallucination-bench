@@ -195,7 +195,7 @@ async function armB(q) {
   return (t || '').trim()
 }
 
-// Arm C: fable-bridge harness -- solver + adversarial blind-verify panel + honesty gate
+// Arm C: AI Guardrail Harness -- solver + adversarial blind-verify panel + honesty gate
 // (one revise that must produce a well-supported answer or abstain -> "NOT ATTEMPTED").
 async function armC(q) {
   const sol = await agent(
