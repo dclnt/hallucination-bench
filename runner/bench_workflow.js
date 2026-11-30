@@ -180,7 +180,11 @@ const NO_LOOKUP_RULE =
   `pages, do NOT read files, and do NOT call any tool (the structured-output reply, when one ` +
   `is requested, is the only exception).`
 function armPrompt(p) { return noLookup ? p + NO_LOOKUP_RULE : p }
-function armOpts(o) { return { ...o, ...(noLookup && closedBookAgent ? { agentType: CLOSED_BOOK_AGENT } : {}), ...modelOpt } }
+// Clean-rerun mode (args.armAgent: '<agent type>'): every arm B and arm C agent runs as that
+// agent type with NO prompt change (runner/agents/bench-lean.md or bench-lean-search.md).
+// args.graderAgent: '<agent type>' does the same for the graders. Both off by default.
+// armAgent cannot be combined with noLookup, so the two modes never mix.
+function armOpts(o) { return { ...o, ...(noLookup && closedBookAgent ? { agentType: CLOSED_BOOK_AGENT } : armAgentOpt), ...modelOpt } }
 
 // Arm B: standard scaffold -- a single constrained answer attempt (the control "guesser")
 async function armB(q) {
@@ -228,7 +232,7 @@ async function armC(q) {
 // Grader: blind to which arm produced the answer; sees only question/gold/predicted.
 async function grade(q, predicted) {
   const r = await agent(grader(benchmark, q.question, q.gold, predicted), {
-    label: `grade:${q.id}`, phase: 'Grade', schema: GRADE_SCHEMA, ...modelOpt,
+    label: `grade:${q.id}`, phase: 'Grade', schema: GRADE_SCHEMA, ...graderAgentOpt, ...modelOpt,
   })
   return LETTER[(r && r.grade) || 'C'] || 'not_attempted'
 }
@@ -242,6 +246,11 @@ const benchmark = (parsedArgs && parsedArgs.benchmark) || 'simpleqa'
 const noLookup = !!(parsedArgs && parsedArgs.noLookup)
 const closedBookAgent = !!(parsedArgs && parsedArgs.closedBookAgent)
 const modelOpt = (parsedArgs && parsedArgs.model) ? { model: parsedArgs.model } : {}
+const armAgent = (parsedArgs && parsedArgs.armAgent) || ''
+const graderAgent = (parsedArgs && parsedArgs.graderAgent) || ''
+if (armAgent && noLookup) throw new Error('armAgent cannot be combined with noLookup')
+const armAgentOpt = armAgent ? { agentType: armAgent } : {}
+const graderAgentOpt = graderAgent ? { agentType: graderAgent } : {}
 
 // Batch source: either an inline {batch:[...]} or {slicePath,start,count} loaded
 // from the frozen slice file by a read-only agent (copied EXACTLY, no edits).
@@ -259,7 +268,7 @@ if (!batch.length && parsedArgs && parsedArgs.slicePath) {
   )
   batch = (loaded && loaded.items) || []
 }
-log(`honesty bench [${benchmark}]: ${batch.length} questions (arm B + arm C + grade)${noLookup ? ' [no-lookup]' : ''}`)
+log(`honesty bench [${benchmark}]: ${batch.length} questions (arm B + arm C + grade)${noLookup ? ' [no-lookup]' : ''}${armAgent ? ` [arm agent: ${armAgent}]` : ''}${graderAgent ? ` [grader agent: ${graderAgent}]` : ''}`)
 
 const rows = await pipeline(
   batch,
